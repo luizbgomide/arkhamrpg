@@ -213,7 +213,7 @@ const WEAPONS=[
  {n:'M1903 Springfield Rifle',s:R,d:'3',i:'3',r:'240 ft',a:1,rc:0.75,c:35,sp:'None'},
  {n:'Petrol Bomb',s:R,d:'1',i:'–',r:'40 ft',a:0,rc:0,c:0.25,sp:'Single use. Splash; Fire (may cause Burned).'},
  {n:'Remington Model 95 Derringer',s:R,d:'2',i:'5',r:'10 ft',a:2,rc:0.06,c:18.4,sp:'Reload after 2 attacks. Very Hard to Find (3 successes to spot).'},
- {n:'Stick of Dynamite',s:R,d:'2',i:'4',r:'Thrown',a:0,rc:0,c:2,sp:'Single use. Blast Radius (2 damage to everyone within 20 ft).'},
+ {n:'Stick of Dynamite',s:R,d:'2',i:'4',r:'45 ft',a:0,rc:0,c:2,sp:'Single use. Blast Radius (2 damage to everyone within 20 ft).'},
  {n:'Thompson M1921A Submachine Gun',s:R,d:'2',i:'3',r:'75 ft',a:5,rc:5,c:175,sp:'Full Auto (+1 damage per success).'},
  {n:'Webley Service Revolver',s:R,d:'2',i:'3',r:'80 ft',a:2,rc:0.25,c:26.75,sp:'Slow Reload (a simple action restores 1 ammo).'},
  {n:'Winchester Model 12 Pump Shotgun',s:R,d:'3',i:'2',r:'40 ft',a:2,rc:0.2,c:63,sp:'Buckshot (−2 to dodge it). Slow Reload.'},

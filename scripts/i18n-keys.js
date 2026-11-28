@@ -15,20 +15,19 @@ function unescape(s){return s.replace(/\\u\{([0-9a-fA-F]+)\}/g,(m,h)=>String.fro
 function content(){
   const w={};global.window=w;global.t=s=>s;global.tk=s=>s;
   for(const f of ['js/catalog.js','js/npcs.js','js/house-rules.js','js/avatar.js']){try{new Function('window',fs.readFileSync(path.join(root,f),'utf8'))(w);}catch(e){if(f!=='js/avatar.js')throw e;}}
-  const out=new Set(),add=s=>{if(typeof s==='string'&&/[A-Za-z]{2}/.test(s))out.add(s);};
+  const out=new Set(),add=s=>{if(typeof s==='string')out.add(s);};
   const A=w.APL;
   Object.keys(A.ARCH).forEach(a=>A.knacksFor(a).forEach(k=>{add(k.name);add(k.text);}));
   Object.entries(A.TRAITS).forEach(([n,[p,q]])=>{add(n);add(p);add(q);});
   const clean=s=>String(s||'').replace(/^House rule\.\s*/,'');
-  const words=s=>/[A-Za-z]{2}/.test(String(s).replace(/\b(ft|max)\b/g,''));
-  A.WEAPONS.forEach(x=>{add(x.n);add(x.sp);add(x.s);if(words(x.r))add(x.r);});
+    A.WEAPONS.forEach(x=>{add(x.n);add(x.sp);add(x.s);add(x.r);});
   A.GEAR.forEach(x=>{add(x.n);add(x.cat);add(x.note);});
   (w.APL_NPCS||[]).forEach(p=>{add(p.n);add(p.cat);add(p.size);add(p.gear);if(p.type!=='Named')add(p.type+' NPC');
     [...(p.ab||[]),...(p.wk||[])].forEach(a=>{add(a[0]);add(a[1]);});
-    (p.atk||[]).forEach(a=>{add(a[0]);add(a[1]);if(words(a[4]))add(a[4]);add(a[5]);});});
+    (p.atk||[]).forEach(a=>{add(a[0]);add(a[1]);add(a[4]);add(a[5]);});});
   (w.APL_NPC_TRAUMAS||[]).forEach(x=>{add(x[1]);add(x[2]);});
   const H=w.HOUSE_RULES||{};
-  [...(H.weapons||[]),...(H.gear||[])].forEach(x=>{add(x.n);add(x.cat);add(x.s);if(x.sp){add(x.sp);add(clean(x.sp));}if(x.note){add(x.note);add(clean(x.note));}});
+  [...(H.weapons||[]),...(H.gear||[])].forEach(x=>{add(x.n);add(x.cat);add(x.s);add(x.r);if(x.sp){add(x.sp);add(clean(x.sp));}if(x.note){add(x.note);add(clean(x.note));}});
   Object.keys(w.AVATAR_COLORS||{}).forEach(add);
   return [...out];
 }
