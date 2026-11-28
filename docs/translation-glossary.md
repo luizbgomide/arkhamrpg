@@ -6,8 +6,8 @@ Units: keep "ft" and "$2.50" as in English everywhere.
 Enemy names: Cultist=es Sectario/ca Sectari/fr Cultiste/pl Kultysta/pt Cultista; Ghoul=es Necrófago/ca Necròfag/fr Goule/pl Ghul/pt Carniçal
 "the ledger" = es el registro / ca el registre / fr le registre / pl rejestr / pt o registro
 GM chip = es DJ / ca DJ / fr MJ / pl MG / pt MJ ; Game Master = Director de juego / Director de joc / Meneur de jeu / Mistrz Gry / Mestre do Jogo
-Insight = Inspiración / Inspiració / Lucidité / Wgląd / Lucidez
-Knack = Talento / Talent / Don / Talent / Talento ; Tier = Rango / Rang / Rang / Poziom / Nível
+Insight = Inspiración / Inspiració / Lucidité / Wgląd / Discernimento
+Knack = Talento / Talent / Don / Talent / Truque ; Tier = Rango / Rang / Rang / Poziom / Categoria
 Horror = horror / horror / horreur / groza / horror ; horror dice = dados de horror / daus d'horror / dés d'horreur / kości grozy / dados de horror
 Injury = herida / ferida / blessure / rana / ferimento ; Trauma = trauma / trauma / traumatisme / trauma / trauma
 damage = daño / dany / dégâts / obrażenia / dano ; pool = reserva / reserva / réserve / pula / reserva
