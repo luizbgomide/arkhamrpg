@@ -36,5 +36,8 @@ const {MESSAGES}=require('../functions/i18n.js');
 for(const code of LANGS){const m=MESSAGES[code];
   if(!m){problems.push('functions/i18n.js: no '+code);continue;}
   for(const k of Object.keys(MESSAGES.en)){if(!m[k])problems.push('functions/i18n.js: '+code+' lacks '+k);else if(holes(m[k])!==holes(MESSAGES.en[k]))problems.push('functions/i18n.js: '+code+'.'+k+' placeholders differ');}}
+// docs/translation-strings.csv (where each string is used, for translators) matches the current strings
+{const {csv,OUT}=require('../scripts/i18n-where.js');
+  if(!fs.existsSync(OUT)||fs.readFileSync(OUT,'utf8')!==csv())problems.push('docs/translation-strings.csv is out of date: run node scripts/i18n-where.js');}
 if(problems.length){console.error(problems.slice(0,60).join('\n')+(problems.length>60?'\n… and '+(problems.length-60)+' more':''));process.exit(1);}
 console.log('i18n: '+LANGS.length+' languages, '+Object.keys(K).length+' strings each, all present; emails too');
