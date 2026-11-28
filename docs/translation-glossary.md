@@ -2,7 +2,7 @@
 
 Term choices used in js/lang/*.js, so later strings stay consistent.
 
-Units: keep "ft" and "$2.50" as in English everywhere.
+Units: keep "ft" and "$2.50" as in English, except pt, which converts feet to meters (1 ft = 0,3 m: 5 ft = 1,5 m, 30 ft = 9 m, 100 ft = 30 m; decimal comma). Weapon and attack ranges are translatable strings for this reason.
 Enemy names: Cultist=es Sectario/ca Sectari/fr Cultiste/pl Kultysta/pt Cultista; Ghoul=es Necrófago/ca Necròfag/fr Goule/pl Ghul/pt Carniçal
 "the ledger" = es el registro / ca el registre / fr le registre / pl rejestr / pt o registro
 GM chip = es DJ / ca DJ / fr MJ / pl MG / pt MJ ; Game Master = Director de juego / Director de joc / Meneur de jeu / Mistrz Gry / Mestre do Jogo

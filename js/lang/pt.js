@@ -1868,7 +1868,6 @@ I18N.add('pt',[
 [`Reload after 2 attacks. Very Hard to Find (3 successes to spot).`,`Recarregar após 2 ataques. Muito difícil de achar (3 sucessos para notar).`],
 [`Stick of Dynamite`,`Banana de dinamite`],
 [`Single use. Blast Radius (2 damage to everyone within 20 ft).`,`Uso único. Raio de explosão (2 de dano a todos a até 6 m).`],
-[`Thrown`,`Arremesso`],
 [`Thompson M1921A Submachine Gun`,`Submetralhadora Thompson M1921A`],
 [`Full Auto (+1 damage per success).`,`Automático (+1 de dano por sucesso).`],
 [`Webley Service Revolver`,`Revólver de serviço Webley`],
@@ -4445,4 +4444,7 @@ I18N.add('pt',[
 [`300 ft`,`90 m`],
 [`350 ft`,`105 m`],
 [`500 ft`,`150 m`],
+[`Better Portuguese, and the dynamite range`,`Português melhor e o alcance da dinamite`],
+[`Improved Portuguese translation, plus a fix to the stick of dynamite’s range.`,`Tradução para o português melhorada e uma correção no alcance da banana de dinamite.`],
+[`A Portuguese-speaking player reworked the Portuguese translation’s game terms to read more naturally, and distances in Portuguese now show in meters. The stick of dynamite also now lists its 45 ft throwing range from the Core Rulebook instead of just “Thrown”, in every language.`,`Um jogador falante de português revisou os termos de jogo da tradução para o português para soarem mais naturais, e as distâncias em português agora aparecem em metros. A banana de dinamite também passa a mostrar seu alcance de arremesso de 13,5 m do Livro Básico em vez de só “Arremessada”, em todos os idiomas.`],
 ]);

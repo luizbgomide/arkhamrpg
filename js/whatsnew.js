@@ -6,6 +6,10 @@
 (function(){
 var TAG_DAYS=14,KEY='apl-wn-seen',TKEY='apl-wn-tags';
 var E=window.WHATSNEW=[
+ {id:'2026-11-28-portuguese',date:'2026-11-28',tags:[],
+  title:tk('Better Portuguese, and the dynamite range'),
+  banner:tk('Improved Portuguese translation, plus a fix to the stick of dynamite’s range.'),
+  body:tk('A Portuguese-speaking player reworked the Portuguese translation’s game terms to read more naturally, and distances in Portuguese now show in meters. The stick of dynamite also now lists its 45 ft throwing range from the Core Rulebook instead of just “Thrown”, in every language.')},
  {id:'2026-11-28-kingsport-mysteries',date:'2026-11-28',tags:[],
   title:tk('Kingsport Mysteries'),
   banner:tk('New: Kingsport Mysteries’ three adventures and their enemies and allies for GMs.'),
