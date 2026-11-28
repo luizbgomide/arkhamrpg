@@ -19,11 +19,12 @@ Install app = Instalar la app / Instal·la l'app / Installer l'appli / Zainstalu
 Send feedback = Enviar comentarios / Envia comentaris / Envoyer un avis / Wyślij opinię / Enviar feedback ; Sign out = Cerrar sesión / Tanca la sessió / Se déconnecter / Wyloguj się / Sair
 momentous = trascendental / transcendental / mémorable / przełomowa / marcante
 Core Rulebook = Manual básico / Manual bàsic / Manuel Essentiel / Podręcznik podstawowy / Livro Básico
-Skills: Agilidad Atletismo Ingenio Presencia Intuición Conocimientos Aplomo; Combate cuerpo a cuerpo; Combate a distancia; Ocultismo
+Skills: Agility Athletics Wits Presence Intuition Knowledge Resolve; Melee Combat; Ranged Combat; Lore
+ es: Agilidad Atletismo Ingenio Presencia Intuición Conocimientos Aplomo; Combate cuerpo a cuerpo; Combate a distancia; Ocultismo
  ca: Agilitat Atletisme Enginy Presència Intuïció Coneixements Aplom; Combat cos a cos; Combat a distància; Ocultisme
  fr: Agilité Athlétisme Méninges Présence Intuition Culture Sang-froid; Corps à corps; Combat à distance; Mystères
  pl: Zwinność Atletyka Spryt Prezencja Intuicja Wiedza Opanowanie; Walka wręcz; Walka dystansowa; Okultyzm
- pt: Agilidade Atletismo Astúcia Presença Intuição Conhecimento Firmeza; Combate corpo a corpo; Combate à distância; Ocultismo
+ pt: Agilidade Atletismo Sagacidade Presença Intuição Conhecimento Determinação; Combate Corpo a Corpo; Combate à Distância; Erudição
 Archetypes: es Aventurero Creyente Guardián Cazador Místico Rebelde Buscador Superviviente
  ca Aventurer Creient Guardià Caçador Místic Rebel Cercador Supervivent
  fr Aventurier Croyant Gardien Chasseur Mystique Électron libre Fouineur Survivant
