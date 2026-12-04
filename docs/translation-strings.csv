@@ -99,8 +99,8 @@ English,Kind,Belongs to,Where
 +1 die when attacking someone engaged with one of its allies.,text,Enemy; Enemy: Wild or Guard Dog,js/npcs.js:46 js/npcs.js:93
 +1 die when attacking someone who has hurt or killed a cat.,text,Enemy: Cat of Ulthar,js/npcs.js:660
 +1 insight limit (after a momentous session),text,,js/ledger/3-render.js:234
-+1 to climbing rolls; a fall stops at the last piton.,text,Catalog,js/catalog.js:251
-+1 to climbing rolls.,text,Catalog,js/catalog.js:251
++1 to each die on climbing rolls; a fall stops at the last piton.,text,Catalog,js/catalog.js:251
++1 to each die on climbing rolls.,text,Catalog,js/catalog.js:251
 +1 to each die on actions tied to the profession of the person it copies.,text,Enemy: Comets,js/npcs.js:123
 +1 to each die on complex actions about sailing or its vessel.,text,Enemy: Mariner,js/npcs.js:595
 +1 to each die on complex actions about sailing or the ocean.,text,Enemy: Nancy “Granny” Orne,js/npcs.js:604
@@ -188,7 +188,7 @@ English,Kind,Belongs to,Where
 "<b>Shopping list:</b> tap <b>Plan</b> next to Buy on the equipment, kit, weapon and knack pickers (or <b>Plan purchases…</b> in the XP section for skill steps and insight) to collect what you want before spending. The list shows the total in money and XP and what you'd have left, flags anything that can't be bought, and <b>Buy all</b> buys the lot. After any purchase, the bar at the bottom offers <b>Undo</b> for a few seconds.",text,,help.html:98
 "<b>Sign in</b> with Google, or with an email and password.",text,,help.html:47
 "<b>Start a campaign or join one.</b> Click <b>+ New campaign</b> to start your own, or open the invite link a friend sent you. Invites sent to your email arrive in your inbox and wait on your <b>My campaigns</b> page.",text,,help.html:49
-"<b>Strain.</b> Restore the pool limit to max, then suffer an injury at the end of your turn.",text,Catalog,js/catalog.js:341
+"<b>Strain.</b> Restore the pool limit to max, then suffer an injury at the end of your turn (or after a complex action in a narrative scene).",text,Catalog,js/catalog.js:341
 <b>Tests.</b> Spend dice and roll. Any die at or above the skill rating is a success.,text,Catalog,js/catalog.js:340
 "<b>The book’s adventure:</b> the enemy list also has the creatures from the Core Rulebook’s adventure, and the Shadows of the Labyrinth list every Psyche knack so you can pick the ones that fit your party.",text,,help.html:127
 "<b>Tomes:</b> in <b>Tomes, relics &amp; debts</b>, add any tome from the Core Rulebook to see its rarity, knowledge bonus and spells in short, and tick <b>Can read it</b> once the investigator has deciphered it. Anything else goes in the notes box underneath. Tomes show on the printable sheet too.",text,,help.html:99
@@ -593,7 +593,7 @@ Ammo 2. A simple action reloads only one circle,text,Enemy: Sheriff John J. Boxl
 "Ammo 2. Spotting it, even in a search, is difficult",text,Enemy: Beatriz Almeida,js/npcs.js:467
 Ammo 3,text,Enemy: Tommy Muldoon,js/npcs.js:615
 Ammo 3. Brutal (+2 to its injury rolls); 3+ successes: thrown back 10 ft and prone,text,Enemy: Mi-Go Soldier,js/npcs.js:299
-"Ammo 5, +1 damage per success",text,Enemy: Mafia Leader,js/npcs.js:80
+"Ammo 5, +1 damage per extra success",text,Enemy: Mafia Leader,js/npcs.js:80
 Amorphous,text,Enemy,js/npcs.js:21
 Amount,text,,js/ledger/3-render.js:222
 Amplifying the Lead,text,Catalog,js/catalog.js:111
@@ -1725,8 +1725,8 @@ From the Alleys Nocturnal,text,Adventure: dk-ulthar,js/adventures.js:181
 "From the book, for your eyes only",text,,js/ledger/6-gm.js:314
 Frozen as Stone,text,Enemy: The Sculptor of Talarion,js/npcs.js:733
 "Fuel for a car, truck or motorcycle.",text,Catalog,js/catalog.js:264
-Full Auto (+1 damage per success).,text,Catalog: Thompson M1921A Submachine Gun,js/catalog.js:217
-Full Auto (+1 damage per success). Heavy Kick (Athletics 5+ or worse: disadvantage).,text,Catalog: Browning M1918 Automatic Rifle,js/catalog.js:207
+Full Auto (+1 damage per extra success).,text,Catalog: Thompson M1921A Submachine Gun,js/catalog.js:217
+Full Auto (+1 damage per extra success). Heavy Kick (Athletics 5+ or worse: disadvantage).,text,Catalog: Browning M1918 Automatic Rifle,js/catalog.js:207
 Full history,text,,js/ledger/3-render.js:247
 Full rest,text,,js/ledger/3-render.js:159
 Fuller Animal Hospital and Aquarium,text,Adventure: km-harbor,js/adventures.js:213 js/adventures.js:216
@@ -2782,7 +2782,7 @@ On your list,text,,js/ledger/6-gm.js:116
 "Once per turn, if it has horror, a simple action heals up to its horror limit; then one character it sees within 45 ft passes a Resolve reaction or suffers 1 horror per horror healed and 1 damage per 2.",text,Enemy: The Dreaming Child,js/npcs.js:755
 "Once per turn, if not engaged, a free action moves it up to 20 ft.",text,Enemy,js/npcs.js:45
 "Once per turn, if not engaged, moves up to 20 ft as a free action.",text,Enemy: Wild or Guard Dog,js/npcs.js:93
-"Once per turn, one opponent within 20 ft makes a Wits reaction; on a failure, during their next turn they’re sure another investigator is a shadow about to kill them.",text,Enemy: Shadows of the Labyrinth,js/npcs.js:203
+"Once per turn, a simple action on one opponent within 20 ft makes a Wits reaction; on a failure, during their next turn they’re sure another investigator is a shadow about to kill them.",text,Enemy: Shadows of the Labyrinth,js/npcs.js:203
 "Once per turn, reroll a reaction to avoid a melee attack.",text,Catalog,js/catalog.js:149
 "Once per turn, reroll a reaction to avoid a ranged attack.",text,Catalog,js/catalog.js:127
 "Once per turn, reroll a reaction to spot a lie or resist being charmed.",text,Catalog,js/catalog.js:129
