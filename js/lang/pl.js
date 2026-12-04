@@ -1671,7 +1671,7 @@ I18N.add('pl',[
 [`Very Wise`,`Bardzo mądry`],
 [`Requires Wise. Reroll one die on every complex Knowledge or Resolve action.`,`Wymaga talentu Mądry. Przerzuć jedną kość w każdej złożonej czynności Wiedzy lub Opanowania.`],
 [`Ward of Protection`,`Znak ochrony`],
-[`Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.`,`Zaklęcie. Złożona czynność Prezencji: ty lub sojusznik w promieniu 50 ft otrzymujecie o 1 mniej obrażeń ze wszystkiego (minimum 1) do końca sceny.`],
+[`Faith, Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.`,`Zaklęcie. Złożona czynność Prezencji: ty lub sojusznik w promieniu 50 ft otrzymujecie o 1 mniej obrażeń ze wszystkiego (minimum 1) do końca sceny.`],
 [`Close Call`,`O włos`],
 [`Faith. Once per session, when you’re dealt an injury you may avoid it and suffer 2 horror instead.`,`Wiara. Raz na sesję, gdy masz otrzymać ranę, możesz jej uniknąć i zamiast tego otrzymać 2 punkty grozy.`],
 [`Light in the Darkest Hour`,`Światło w najciemniejszej godzinie`],

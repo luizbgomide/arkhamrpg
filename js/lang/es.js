@@ -1671,7 +1671,7 @@ I18N.add('es',[
 [`Very Wise`,`Muy sabio`],
 [`Requires Wise. Reroll one die on every complex Knowledge or Resolve action.`,`Requiere Sabio. Repite la tirada de un dado en cada acción compleja de Conocimientos o Aplomo.`],
 [`Ward of Protection`,`Salvaguarda mágica`],
-[`Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.`,`Hechizo. Acción compleja de Presencia: tú o un aliado a 50 ft o menos recibís 1 de daño menos de todo (mínimo 1) durante el resto de la escena.`],
+[`Faith, Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.`,`Hechizo. Acción compleja de Presencia: tú o un aliado a 50 ft o menos recibís 1 de daño menos de todo (mínimo 1) durante el resto de la escena.`],
 [`Close Call`,`De milagro`],
 [`Faith. Once per session, when you’re dealt an injury you may avoid it and suffer 2 horror instead.`,`Fe. Una vez por sesión, cuando te infligen una herida puedes evitarla y sufrir 2 de horror en su lugar.`],
 [`Light in the Darkest Hour`,`Una luz en la oscuridad`],

@@ -1671,7 +1671,7 @@ I18N.add('fr',[
 [`Very Wise`,`Avisé (supérieur)`],
 [`Requires Wise. Reroll one die on every complex Knowledge or Resolve action.`,`Requiert Avisé. Relancez un dé lors de chaque action complexe de Culture ou de Sang-froid.`],
 [`Ward of Protection`,`Glyphe de protection`],
-[`Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.`,`Sort. Action complexe de Présence : vous ou un allié à 50 ft ou moins subissez 1 point de dégâts de moins de toute source (minimum 1) pour le reste de la scène.`],
+[`Faith, Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.`,`Sort. Action complexe de Présence : vous ou un allié à 50 ft ou moins subissez 1 point de dégâts de moins de toute source (minimum 1) pour le reste de la scène.`],
 [`Close Call`,`Il s’en est fallu de peu`],
 [`Faith. Once per session, when you’re dealt an injury you may avoid it and suffer 2 horror instead.`,`Foi. Une fois par séance, quand vous recevez une blessure, vous pouvez l’éviter et subir 2 points d’horreur à la place.`],
 [`Light in the Darkest Hour`,`Une lumière au plus noir de la nuit`],

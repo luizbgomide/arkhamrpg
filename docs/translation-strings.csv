@@ -3546,7 +3546,7 @@ Spell. Complex Lore action: someone who can hear and understand it may reroll up
 "Spell. Complex Lore action: someone within 50 ft takes 2 damage, and the Choking injury with 3+ successes. Each 1 costs it 1 horror; a trauma from casting chokes it instead.",text,Enemy: Wizard of Yog-Sothoth,js/npcs.js:402
 Spell. Complex Lore action: three torch-bright green spheres appear within 100 ft for the scene; anyone starting their turn in their light must pass a Resolve action or suffer 1 horror.,text,Enemy: Wizard of Yog-Sothoth,js/npcs.js:401
 "Spell. Complex Lore action: you or an ally within 30 ft becomes an untouchable, unseen mist that can pass through anything air can, until the end of the investigators’ next turn. Each extra success adds a target or a turn. Any 1s: 1 horror to you and each target.",text,Catalog,js/catalog.js:61
-Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.,text,Catalog,js/catalog.js:175
+Faith, Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.,text,Catalog,js/catalog.js:175
 Spell. Complex Resolve action: invisible for the scene or until revealed.,text,Enemy: Servant of the Lurker,js/npcs.js:406
 Spell. Complex Wits action on someone in earshot (100 ft): 1 damage and 1 horror per success. Each 1 it rolls costs it 1 horror.,text,Enemy: Devotee of the Key,js/npcs.js:387
 Spell. Difficult Lore action: a spirit animates a nearby corpse as a Zombie. It doesn’t obey and attacks the living. Any 1s cost it 1 damage.,text,Enemy: Clarence Sullivan,js/npcs.js:497

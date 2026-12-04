@@ -1671,7 +1671,7 @@ I18N.add('ca',[
 [`Very Wise`,`Molt savi`],
 [`Requires Wise. Reroll one die on every complex Knowledge or Resolve action.`,`Requereix Savi. Repeteix la tirada d'un dau en cada acció complexa de Coneixements o Aplom.`],
 [`Ward of Protection`,`Salvaguarda màgica`],
-[`Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.`,`Encanteri. Acció complexa de Presència: tu o un aliat a 50 ft o menys rebeu 1 de dany menys de tot (mínim 1) durant la resta de l'escena.`],
+[`Faith, Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.`,`Encanteri. Acció complexa de Presència: tu o un aliat a 50 ft o menys rebeu 1 de dany menys de tot (mínim 1) durant la resta de l'escena.`],
 [`Close Call`,`De miracle`],
 [`Faith. Once per session, when you’re dealt an injury you may avoid it and suffer 2 horror instead.`,`Fe. Un cop per sessió, quan et causen una ferida pots evitar-la i patir 2 d'horror en lloc seu.`],
 [`Light in the Darkest Hour`,`Una llum en la foscor`],
