@@ -1605,7 +1605,7 @@ I18N.add('fr',[
 [`Healer`,`Guérisseur`],
 [`When mundane healing gets 3+ successes, the patient heals one extra damage and one injury.`,`Quand des soins ordinaires obtiennent 3+ réussites, le patient récupère un point de dégâts et une blessure de plus.`],
 [`Heroic Disarm`,`Désarmement héroïque`],
-[`When grappling an armed enemy with Athletics gets 2+ successes, also disarm them; with 3 successes you take the weapon.`,`Quand une empoignade à l’Athlétisme contre un ennemi armé obtient 2+ réussites, vous le désarmez aussi ; avec 3 réussites, vous prenez l’arme.`],
+[`When grappling or attacking an armed enemy with Athletics gets 2+ successes, also disarm them; with 3 successes you take the weapon.`,`Quand une empoignade à l’Athlétisme contre un ennemi armé obtient 2+ réussites, vous le désarmez aussi ; avec 3 réussites, vous prenez l’arme.`],
 [`Quick Hands`,`Dextérité`],
 [`Once per turn, take out or put away an item as a free action.`,`Une fois par tour, sortez ou rangez un objet en action gratuite.`],
 [`Sure-Footed`,`Pied sûr`],

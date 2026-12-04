@@ -134,7 +134,7 @@ const KT={
 'Fierce':'Once per scene, reroll one die on a complex Athletics or Melee Combat action.',
 'Healer':'When mundane healing gets 3+ successes, the patient heals one extra damage and one injury.',
 'Helpful':'Once per scene, a simple action describing how you help an ally gives them advantage on complex actions and reactions until the next investigators’ turn (or five minutes in a narrative scene).',
-'Heroic Disarm':'When grappling an armed enemy with Athletics gets 2+ successes, also disarm them; with 3 successes you take the weapon.',
+'Heroic Disarm':'When grappling or attacking an armed enemy with Athletics gets 2+ successes, also disarm them; with 3 successes you take the weapon.',
 'Inspired':'Once per session at the start of the investigators’ turn, if you have no insight, gain 1.',
 'Killing Blow':'+1 to the injury roll whenever you inflict an injury.',
 'Light on Your Feet':'Once per turn, stand up from prone as a free action.',

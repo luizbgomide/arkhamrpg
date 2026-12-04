@@ -4268,7 +4268,7 @@ What’s unresolved?,text,,js/ledger/6-gm.js:318
 "When an investigator needs something in its domain (a form, an answer, a permit), a complex Presence action with advantage, or Wits with disadvantage (or pay $5), gets it.",text,Enemy: Local Official,js/npcs.js:592
 "When an otherworldly entity is summoned within 100 ft, a Lore reaction stops the summoning (−2 to the die against a Monstrous NPC).",text,Tome: The Necronomicon,js/tomes.js:43
 "When Burned, it must pass a Resolve action or flee the scene.",text,Enemy: Mummy,js/npcs.js:451
-"When grappling an armed enemy with Athletics gets 2+ successes, also disarm them; with 3 successes you take the weapon.",text,Catalog,js/catalog.js:137
+"When grappling or attacking an armed enemy with Athletics gets 2+ successes, also disarm them; with 3 successes you take the weapon.",text,Catalog,js/catalog.js:137
 "When he aids an ally with something about the Dreamlands, they add two dice instead of one and drop the two lowest.",text,Enemy: Maximillious Brook,js/npcs.js:821
 "When he aids an investigator’s Knowledge or Lore action, they may use his skill rating instead of theirs.",text,Enemy: Doctor Henry Armitage,js/npcs.js:105
 "When hit by a melee weapon, a Lore reaction sends the weapon to another time or place.",text,Enemy: Conglomeration of Spheres,js/npcs.js:413
