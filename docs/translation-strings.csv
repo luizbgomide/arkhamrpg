@@ -1566,7 +1566,7 @@ Faith. Once per session before the investigators’ turn: until the next turn he
 "Faith. Once per session, complex Lore action on an engaged character: lower their horror dice limit by 1 per success. If you fail, you suffer 1 horror.",text,Catalog,js/catalog.js:29 js/demo.js:5
 "Faith. Once per session, complex Lore action: the ground around you (10 ft across per success) is hallowed until the end of your next turn. Supernatural and otherworldly creatures on it attack with disadvantage.",text,Catalog,js/catalog.js:32
 "Faith. Once per session, when you’re dealt an injury you may avoid it and suffer 2 horror instead.",text,Catalog,js/catalog.js:30
-"Faith. While openly holding a meaningful religious item, complex Resolve action: until the end of the investigators’ next turn, monstrous and inhuman enemies (and humans under otherworldly influence) have disadvantage on complex actions against you.",text,Catalog,js/catalog.js:37
+"Faith. While openly holding a meaningful religious item, complex Resolve action: with success, until the end of the investigators’ next turn, monstrous and inhuman enemies (and humans under otherworldly influence) have disadvantage on complex actions against you.",text,Catalog,js/catalog.js:37
 Familiar Spirit,text,Catalog,js/catalog.js:57
 Family & friends,text,Catalog,js/catalog.js:334 js/ledger/3-render.js:237 js/ledger/4-creator.js:129
 Family &amp; friends,text,Catalog,js/catalog.js:334
@@ -2738,7 +2738,7 @@ On your list,text,,js/ledger/6-gm.js:116
 "Once per scene, when hit, it cancels all the damage and injuries.",text,Enemy: Voodooist,js/npcs.js:568
 "Once per scene, when you fail a complex action for an inspiration knack, suffer 1 horror to gain 1 insight.",text,Catalog,js/catalog.js:93
 "Once per scene, when you fail to lie, an Intuition reaction lets you tell a different lie that is believed without a check. On a 6 the new lie must be even bigger.",text,Catalog,js/catalog.js:71
-"Once per session after a successful complex action, go on a roll: add a bonus die to every complex action until the scene ends or you roll two 1s.",text,Catalog,js/catalog.js:72
+"Once per session after a successful complex action, go on a roll: add a bonus die to every complex action until the scene ends or you roll two 1s in one action.",text,Catalog,js/catalog.js:72
 "Once per session at the start of the investigators’ turn, if you have no insight, gain 1.",text,Catalog,js/catalog.js:138
 "Once per session in a narrative scene, a simple action helps an ally within 20 ft: they gain 1 insight and +1 to each die on their next complex Presence or Wits action.",text,Enemy: Lola Hayes,js/npcs.js:586
 "Once per session in a narrative scene, complex Intuition action: build a blind for 3 people (+1 per extra success). Those inside have cover and can’t be found by mundane means unless they do something obvious.",text,Catalog,js/catalog.js:46
@@ -2766,7 +2766,7 @@ On your list,text,,js/ledger/6-gm.js:116
 "Once per session, complex Resolve action: restore your pool limit to its maximum. With 2+ successes, also heal one injury.",text,Catalog,js/catalog.js:85
 "Once per session, difficult complex Lore action: opens a gate to a Dreamlands place you choose for 4d6 hours (the GM rolls); nothing can close it early.",text,Tome: My Steps in Dreaming Lands,js/tomes.js:87
 "Once per session, difficult Lore action: suffer 1d3 horror, then until the end of the next scene reroll dice equal to your horror dice limit on complex Lore or Knowledge actions. Three casting together: one step easier, but each suffers 1d3+2 horror.",text,Tome: Ars Magnum Oculus,js/tomes.js:56
-"Once per session, pick a character in the scene: +2 to each die on reactions to avoid their attacks and effects, but you suffer 1 horror whenever you become engaged with them.",text,Catalog,js/catalog.js:84
+"Once per session, pick a character in the scene: until the end of the scene +2 to each die on reactions to avoid their attacks and effects, but you suffer 1 horror whenever you become engaged with them.",text,Catalog,js/catalog.js:84
 "Once per session, she suffers 1 horror to bring an engaged character’s horror dice limit to 0; they then have disadvantage on everything for the rest of the scene.",text,Enemy: Nancy “Granny” Orne,js/npcs.js:603
 "Once per session, very difficult Lore action: curse a character (they gain Creatures of the Deep and attack Deep Ones with disadvantage). Once a day they may try a very difficult Resolve or Lore action to lift it; after 1d3+3 days they become a Deep One.",text,Enemy: Hunting Deep One,js/npcs.js:174
 "Once per turn after a claw hit, it may claw the same target again.",text,Enemy: Child of Blood,js/npcs.js:557
@@ -3530,7 +3530,7 @@ Spell. Complex Lore action on a target within 100 ft: they and everyone within 2
 Spell. Complex Lore action on a target within 50 ft: 1 damage per success; 3+ damage after reductions also Burns them.,text,Enemy: Queen’s Knight,js/npcs.js:222
 Spell. Complex Lore action on a target within 50 ft: 2 damage plus 1 damage and 1 horror per success; each 6 also hits another target within 20 ft of the first.,text,Enemy: Staff of Silenus,js/npcs.js:315
 Spell. Complex Lore action on a target within 50 ft: 2 damage plus 1 per two successes; two or more 6s also injure. Any 1s cost it 2 damage.,text,Enemy: Ethel Smith,js/npcs.js:505
-Spell. Complex Lore action on an NPC within 100 ft: they discard one die from their pool per success.,text,Catalog,js/catalog.js:59
+Spell. Once per session, complex Lore action on an NPC within 100 ft: they discard one die from their pool per success.,text,Catalog,js/catalog.js:59
 "Spell. Complex Lore action on an otherworldly Minor NPC within 20 ft: it returns to its world, barred for a month per success. Raise the difficulty once for a Major NPC, twice for a Monstrous one. A 1 costs you 1 horror; three 1s banish you too.",text,Catalog,js/catalog.js:54
 Spell. Complex Lore action on someone within 10 ft: they heal up to 3 damage; with 2+ successes their horror limit also drops by 1.,text,Enemy: Aziza,js/npcs.js:351
 "Spell. Complex Lore action on someone within 20 ft (with advantage if its tentacles hit them this turn): unless they pass a Resolve reaction, 3 damage and 2 horror, and it heals 2.",text,Enemy: The Haunter,js/npcs.js:479
@@ -3545,7 +3545,7 @@ Spell. Complex Lore action: one character within 50 ft takes 2 damage. At the st
 Spell. Complex Lore action: someone who can hear and understand it may reroll up to two dice on their next action.,text,Enemy: Frank Cox,js/npcs.js:501
 "Spell. Complex Lore action: someone within 50 ft takes 2 damage, and the Choking injury with 3+ successes. Each 1 costs it 1 horror; a trauma from casting chokes it instead.",text,Enemy: Wizard of Yog-Sothoth,js/npcs.js:402
 Spell. Complex Lore action: three torch-bright green spheres appear within 100 ft for the scene; anyone starting their turn in their light must pass a Resolve action or suffer 1 horror.,text,Enemy: Wizard of Yog-Sothoth,js/npcs.js:401
-"Spell. Complex Lore action: you or an ally within 30 ft becomes an untouchable, unseen mist that can pass through anything air can, until the end of the investigators’ next turn. Each extra success adds a target or a turn. Any 1s: 1 horror to you and each target.",text,Catalog,js/catalog.js:61
+"Spell. Complex Lore action: you or an ally within 30 ft becomes an untouchable, unseen mist that can pass through anything air can, until the end of the investigators’ next turn (five minutes in a narrative scene). Each extra success adds a target or a turn. Any 1s: 1 horror to you and each target.",text,Catalog,js/catalog.js:61
 Faith, Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.,text,Catalog,js/catalog.js:175
 Spell. Complex Resolve action: invisible for the scene or until revealed.,text,Enemy: Servant of the Lurker,js/npcs.js:406
 Spell. Complex Wits action on someone in earshot (100 ft): 1 damage and 1 horror per success. Each 1 it rolls costs it 1 horror.,text,Enemy: Devotee of the Key,js/npcs.js:387

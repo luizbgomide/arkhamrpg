@@ -4,10 +4,10 @@
 window.APL = (function(){
 const K=s=>s.split('|').map(x=>x.trim()).filter(Boolean);
 const ARCH={
- Adventurer:{three:['athletics','intuition','ranged'],two:'wits',t:[K('Brawler|Light on Your Feet|Navigator|Pulp Heroics|Scrappy|Storyteller|Strong|Treasure Hunter'),K('Awe-inspiring Display*|Dodgy|Healer|Heroic Disarm|Quick Hands|Sure-Footed|Trained|Very Strong'),K('Quick Loader|Skilled Fighter|Skilled Shot|Tracker|Trench Warfare|Very Trained'),K('Dead Lift*|Fearless*|Swing into Action*')]},
+ Adventurer:{three:['agility','athletics','ranged'],two:'wits',t:[K('Brawler|Light on Your Feet|Navigator|Pulp Heroics|Scrappy|Storyteller|Strong|Treasure Hunter'),K('Awe-inspiring Display*|Dodgy|Healer|Heroic Disarm|Quick Hands|Sure-Footed|Trained|Very Strong'),K('Quick Loader|Skilled Fighter|Skilled Shot|Tracker|Trench Warfare|Very Trained'),K('Dead Lift*|Fearless*|Swing into Action*')]},
  Believer:{three:['knowledge','lore','resolve'],two:'presence',t:[K('Blinding Light|Cleanse the Spirit*|Empathetic|Helpful|Inspirational Healing*|Inspired|Instrument of Faith*|Storyteller|Symbol of Belief*'),K('Blessing of Sanctuary*|Dealer|Ear for Truth|Exile the Supernatural*|Hallowed Ground*|Healer|Very Empathetic|Wise'),K('Attune|Determination|Linguist|Scrappy|Very Wise|Ward of Protection'),K('Close Call*|Light in the Darkest Hour*|Prayer of Hope*')]},
- Guardian:{three:['melee','presence','resolve'],two:'athletics',t:[K('Brawler|Come and Get Me*|Determination|Dodgy|Fierce|Healer|Helpful|Inspired|Scrappy'),K('Rational Thinking|Set Them Up…|Skilled Fighter|Stick and Move|Strong|The Best Defense…|Trench Warfare|Very Fierce'),K('Ear for Truth|Heroic Disarm|Improved Come and Get Me*|Like a Rock*|Never Give Up*|Pulp Heroics|Very Strong'),K('Gotta Get Past Me*|Protector*')]},
- Hunter:{three:['intuition','melee','ranged'],two:'athletics',t:[K('Accurate|Ambush|Driver|Killing Blow|Quick Hands|Stick and Move|Sure-Footed|The Best Defense…|Tracker'),K('Cheap Shot|Fierce|I’ve Seen Worse*|Quick Loader|Skilled Shot|Two-Blade Fighting|Two-Pistol Fighting|Very Accurate'),K('Fast|If It Bleeds…*|Improved Tracker*|Suppressing Fire!|Very Fierce|Weak Spot'),K('Hunter’s Blind*|Slayer*|Trick Shooter*')]},
+ Guardian:{three:['melee','presence','resolve'],two:'athletics',t:[K('Brawler|Come and Get Me*|Determination|Dodgy|Fierce|Healer|Helpful|Inspired|Scrappy'),K('Rational Thinking|Set Them Up…|Skilled Fighter|Stick and Move|Strong|The Best Defense…|Trench Warfare|Very Fierce'),K('Ear for Truth|Heroic Disarm|Improved Come and Get Me*|Never Give Up*|Pulp Heroics|Very Strong'),K('Gotta Get Past Me*|Like a Rock*|Protector*')]},
+ Hunter:{three:['intuition','melee','ranged'],two:'agility',t:[K('Accurate|Ambush|Driver|Killing Blow|Quick Hands|Stick and Move|Sure-Footed|The Best Defense…|Tracker'),K('Cheap Shot|Fierce|I’ve Seen Worse*|Quick Loader|Skilled Shot|Two-Blade Fighting|Two-Pistol Fighting|Very Accurate'),K('Fast|If It Bleeds…*|Improved Tracker*|Suppressing Fire!|Very Fierce|Weak Spot'),K('Hunter’s Blind*|Slayer*|Trick Shooter*')]},
  Mystic:{three:['intuition','knowledge','presence'],two:'lore',t:[K('Blinding Light|Counterspell*|Dealer|Dodgy|Driver|Haunting Whispers*|Hypnotic Tone*|Light on Your Feet|Wise'),K('Attune|Azure Flame*|Linguist|Premonition*|Resolute|Shadows in the Eye*|Very Wise|Ward of Protection'),K('Driven by Horrors Seen*|Familiar Spirit*|Glimpses of Great Antiquity*|Mists of R’lyeh*|Storm of Spirits*|Very Resolute'),K('Banish*|Prescient*|Shrivelling*')]},
  Rogue:{three:['agility','knowledge','wits'],two:'intuition',t:[K('Ambush|Breaking and Entering*|Cheap Shot|Clever|Dodgy|Fast|Pickpocket|Quick Hands|The Best Defense…'),K('Accurate|Backstab*|Brawler|Empathic Mind|Scrappy|Stick and Move|Treasure Hunter|Very Clever'),K('Killing Blow|Known Liar*|Skilled Fighter|Storyteller|Two-Blade Fighting|Very Accurate'),K('Fade Away*|On a Roll*|Silver-Tongued*')]},
  Seeker:{three:['lore','ranged','wits'],two:'knowledge',t:[K('Brilliant Insight*|Dealer|Dodgy|Ear for Truth|Linguist|Scientific*|Smart|Sure-Footed|Weak Spot'),K('Attune|Empathetic|Empathic Mind|Storyteller|The Pen Is Mightier…*|Thinking Ahead*|Tracker|Very Smart'),K('Eat Lead!|Helpful|Killing Blow|Rational Thinking|Two-Pistol Fighting|Very Empathetic'),K('Flawless Memory*|I Have a Hunch*|Nosy Questions*')]},
@@ -34,7 +34,7 @@ const KT={
 'Instrument of Faith':'Faith. Once per session, a simple action blesses a weapon for the scene: attacks with it that roll any 6s deal +1 damage.',
 'Light in the Darkest Hour':'Faith. Once per session, before the investigators’ turn: until your next turn, you and every ally in the scene ignore all injuries and traumas and can’t suffer new ones.',
 'Prayer of Hope':'Faith. Once per scene, complex Presence action: per success, allies within 20 ft heal 1 damage and lower their horror dice limit by 1. With 3+ successes, allies also get advantage on complex actions for the rest of this turn.',
-'Symbol of Belief':'Faith. While openly holding a meaningful religious item, complex Resolve action: until the end of the investigators’ next turn, monstrous and inhuman enemies (and humans under otherworldly influence) have disadvantage on complex actions against you.',
+'Symbol of Belief':'Faith. While openly holding a meaningful religious item, complex Resolve action: with success, until the end of the investigators’ next turn, monstrous and inhuman enemies (and humans under otherworldly influence) have disadvantage on complex actions against you.',
 // Guardian unique
 'Come and Get Me':'Complex Presence action targeting all Minor NPC enemies (or one Monstrous NPC) within 30 ft. On a success, next turn they must spend at least one die moving toward you and at least one attacking you.',
 'Gotta Get Past Me':'Simple action to guard an area up to 10 ft across. When an enemy passes through, an Athletics reaction stops them moving for the rest of their turn; on a 6 they also take 2 damage.',
@@ -56,9 +56,9 @@ const KT={
 'Driven by Horrors Seen':'Once per turn before a complex action, if your horror dice limit is under 6, suffer 1 horror to add three dice to the roll.',
 'Familiar Spirit':'Spell. Once per session, complex Intuition action: summon and talk to the spirit of someone you knew. It’s invisible to others, passes through walls at walking speed and can scout and report back.',
 'Glimpses of Great Antiquity':'Spell. Once per session, a Lore action: on a success, ask the GM for one clue about the scene or refill your insight to its limit. On a failure, suffer 1 horror.',
-'Haunting Whispers':'Spell. Complex Lore action on an NPC within 100 ft: they discard one die from their pool per success.',
+'Haunting Whispers':'Spell. Once per session, complex Lore action on an NPC within 100 ft: they discard one die from their pool per success.',
 'Hypnotic Tone':'+1 to each die on complex actions to persuade someone to do what you want.',
-'Mists of R’lyeh':'Spell. Complex Lore action: you or an ally within 30 ft becomes an untouchable, unseen mist that can pass through anything air can, until the end of the investigators’ next turn. Each extra success adds a target or a turn. Any 1s: 1 horror to you and each target.',
+'Mists of R’lyeh':'Spell. Complex Lore action: you or an ally within 30 ft becomes an untouchable, unseen mist that can pass through anything air can, until the end of the investigators’ next turn (five minutes in a narrative scene). Each extra success adds a target or a turn. Any 1s: 1 horror to you and each target.',
 'Premonition':'Once per scene, if your horror dice limit is under 6, suffer 1 horror and name a danger in the scene: you and allies within 15 ft get +1 to each reaction against it until the start of your next turn.',
 'Prescient':'At the start of each session, roll four dice and set them aside. Before a complex action or reaction you may swap one of your dice for one of these results (each once). You suffer 2 horror per result left unused at session end.',
 'Shadows in the Eye':'Spell. Once per scene, complex Lore action: set four horror dice beside your pool. Until the scene ends, spend them only on reactions against ranged attacks or on stealth actions.',
@@ -69,7 +69,7 @@ const KT={
 'Breaking and Entering':'+1 to each die on complex actions to get past locks and other security.',
 'Fade Away':'Once per scene, complex Agility action: vanish, then reappear at the start of your next turn anywhere accessible in the scene.',
 'Known Liar':'Once per scene, when you fail to lie, an Intuition reaction lets you tell a different lie that is believed without a check. On a 6 the new lie must be even bigger.',
-'On a Roll':'Once per session after a successful complex action, go on a roll: add a bonus die to every complex action until the scene ends or you roll two 1s.',
+'On a Roll':'Once per session after a successful complex action, go on a roll: add a bonus die to every complex action until the scene ends or you roll two 1s in one action.',
 'Silver-Tongued':'A successful lie with 2+ successes can’t be seen through. With 3+ successes, add a second related lie for free that also can’t be seen through.',
 // Seeker unique
 'Brilliant Insight':'When a complex Knowledge or Lore action rolls two or more 6s, you or an ally within earshot regain 1 insight (up to the limit).',
@@ -81,7 +81,7 @@ const KT={
 'Thinking Ahead':'In a structured scene, after a complex Knowledge action that rolls any 6s, take a simple action without spending a die.',
 // Survivor unique
 'Last One Standing':'If the only allies within 50 ft are wounded, you may reroll one die on any complex action or reaction.',
-'Nope!':'Once per session, pick a character in the scene: +2 to each die on reactions to avoid their attacks and effects, but you suffer 1 horror whenever you become engaged with them.',
+'Nope!':'Once per session, pick a character in the scene: until the end of the scene +2 to each die on reactions to avoid their attacks and effects, but you suffer 1 horror whenever you become engaged with them.',
 'Not Done Yet':'Once per session, complex Resolve action: restore your pool limit to its maximum. With 2+ successes, also heal one injury.',
 'Tough as Iron':'When you suffer an injury, roll a die: if it’s equal to or higher than your Resolve, ignore its effects until the end of the scene (it still counts for later injury rolls).',
 // Dreamer unique (Dreams of Kingsport). Going without sleep: see the book, page 95.
