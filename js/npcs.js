@@ -200,7 +200,7 @@ return [
   ['Optimistic · Unseen Coils','Once per scene, complex Lore action on someone within 30 ft: they suffer a trauma, rolling two dice and keeping the higher.'],
   ['Cautious · Creeping Fear','Adds a Spike ranged attack (damage 2, injury 5, 20 ft). Anyone it damages who skips or fails a Resolve reaction spends their whole next turn moving away from it by the safest route.'],
   ['Skeptical · Leeching Doubt','Once per scene, a simple action against any number of characters within 30 ft: each who skips or fails a Resolve reaction takes 1 horror, and 1 more at the start of each of their turns until they take any damage.'],
-  ['Stubborn · Whispers of Uncertainty','Once per turn, a simple action on one opponent within 20 ft makes a Wits reaction; on a failure, during their next turn they’re sure another investigator is a shadow about to kill them.'],
+  ['Stubborn · Whispers of Uncertainty','Once per turn, a simple action targets one opponent within 20 ft, who makes a Wits reaction; on a failure, during their next turn they’re sure another investigator is a shadow about to kill them.'],
   ['Thrifty · Writhing Body','Once per scene, a simple action on someone within 30 ft: on a failed Resolve reaction their weapons, relics and tomes look like oozing worms until the adversaries’ next turn. Keeping hold of them costs 1d6 horror.'],
   ['Selfless · Bitter Bite','Replaces Writhing Tendrils with a melee attack (damage 3, injury 3, 10 ft). If it injures someone, they choose another ally to take the injury instead, then suffer 1 horror.'],
   ['Ambitious · Ambition’s Folly',FOLLY[1]],

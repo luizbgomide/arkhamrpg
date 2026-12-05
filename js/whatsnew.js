@@ -6,6 +6,10 @@
 (function(){
 var TAG_DAYS=14,KEY='apl-wn-seen',TKEY='apl-wn-tags';
 var E=window.WHATSNEW=[
+ {id:'2026-12-05-errata',date:'2026-12-05',tags:[],
+  title:tk('Core Rulebook errata 1.31'),
+  banner:tk('Rules updated to the official errata (version 1.31).'),
+  body:tk('The Adventurer can now raise Agility (not Intuition) to 3+, and the Hunter is capped at 2+ in Agility instead of Athletics; characters created before this keep their skill limits. Like a Rock is now a tier 4 Guardian knack, and a handful of knacks, weapons, gear and the strain rule match the errata wording. Thanks to a Portuguese-speaking player for applying it, along with more Portuguese fixes.')},
  {id:'2026-11-28-portuguese',date:'2026-11-28',tags:[],
   title:tk('Better Portuguese, and the dynamite range'),
   banner:tk('Improved Portuguese translation, plus a fix to the stick of dynamite’s range.'),

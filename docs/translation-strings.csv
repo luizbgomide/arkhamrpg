@@ -99,9 +99,9 @@ English,Kind,Belongs to,Where
 +1 die when attacking someone engaged with one of its allies.,text,Enemy; Enemy: Wild or Guard Dog,js/npcs.js:46 js/npcs.js:93
 +1 die when attacking someone who has hurt or killed a cat.,text,Enemy: Cat of Ulthar,js/npcs.js:660
 +1 insight limit (after a momentous session),text,,js/ledger/3-render.js:234
++1 to each die on actions tied to the profession of the person it copies.,text,Enemy: Comets,js/npcs.js:123
 +1 to each die on climbing rolls; a fall stops at the last piton.,text,Catalog,js/catalog.js:251
 +1 to each die on climbing rolls.,text,Catalog,js/catalog.js:251
-+1 to each die on actions tied to the profession of the person it copies.,text,Enemy: Comets,js/npcs.js:123
 +1 to each die on complex actions about sailing or its vessel.,text,Enemy: Mariner,js/npcs.js:595
 +1 to each die on complex actions about sailing or the ocean.,text,Enemy: Nancy “Granny” Orne,js/npcs.js:604
 +1 to each die on complex actions tied to its everyday profession.,text,Enemy: Cultist of Ash,js/npcs.js:215
@@ -397,7 +397,7 @@ A painter who has finally found an audience,text,Adventure: dk-icon,js/adventure
 A Palace of Pink Marble,text,Adventure: km-silk,js/adventures.js:225
 "A plank from a 1683 wreck said to carry part of John Dee’s occult library floats up near Marbletooth Island, and the Eben Hall School hires the investigators as divers. Something huge, banished under the sea floor centuries ago, is clawing its way out.",text,Adventure: dk-deep,js/adventures.js:152
 "A pocket compass for finding north, and the way home.",text,Catalog,js/catalog.js:253
-"A Portuguese-speaking player reworked the Portuguese translation’s game terms to read more naturally, and distances in Portuguese now show in meters. The stick of dynamite also now lists its 45 ft throwing range from the Core Rulebook instead of just “Thrown”, in every language.",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:12
+"A Portuguese-speaking player reworked the Portuguese translation’s game terms to read more naturally, and distances in Portuguese now show in meters. The stick of dynamite also now lists its 45 ft throwing range from the Core Rulebook instead of just “Thrown”, in every language.",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:16
 A possible ally who knows about the stray dogs (use her profile),text,Adventure: km-harbor,js/adventures.js:215
 A Prayer to St. Mary,text,Adventure: am-road,js/adventures.js:81
 A private cabin and a good dining room.,text,Catalog,js/catalog.js:259
@@ -528,7 +528,7 @@ Advantage on Melee Combat and Resolve actions within 30 ft of open flame. Horror
 Adventure: {name},text,,js/ledger/6-gm.js:349
 Adventurer,text,Archetype: Adventurer,js/catalog.js:7 js/ledger/1-state.js:21
 Adventures,text,,js/ledger/6-gm.js:123 js/ledger/6-gm.js:126
-Adventures you’ve played,text,What's new: 2026-11-25-played,js/avatar.js:19 js/home.js:60 js/whatsnew.js:30 help.html:126
+Adventures you’ve played,text,What's new: 2026-11-25-played,js/avatar.js:19 js/home.js:60 js/whatsnew.js:34 help.html:126
 Adversaries,text,,js/ledger/6-gm.js:401
 Adversaries are surprised,text,,js/ledger/6-gm.js:402
 Adversaries’ turn,text,,js/ledger/6-gm.js:66 js/ledger/6-gm.js:404
@@ -667,7 +667,7 @@ Ardor,text,Tome: The Thibodeaux-Landry Recipes,js/tomes.js:62
 "Arkham Horror RPG Ledger keeps your group's Arkham Horror RPG investigators in one place. Every change shows up for everyone at the table straight away, on phones, tablets and laptops.",text,,help.html:40
 Arkham Investigator,text,Catalog,js/catalog.js:320
 Arkham investigator sheet,text,Catalog,js/catalog.js:300
-Arkham Mysteries,text,Adventure: am; What's new: 2026-11-25-arkham-mysteries,js/adventures.js:7 js/whatsnew.js:26
+Arkham Mysteries,text,Adventure: am; What's new: 2026-11-25-arkham-mysteries,js/adventures.js:7 js/whatsnew.js:30
 Arkham sheet,text,,js/ledger/4-creator.js:239
 Arkham’s newspaper,text,Adventure: am-thrice,js/adventures.js:90
 Around town,text,Catalog,js/catalog.js:265 js/ledger/3-render.js:338
@@ -768,7 +768,7 @@ Below the cliffs; explore it at low tide,text,Adventure: km-leap,js/adventures.j
 Belt and Holster,text,Catalog,js/catalog.js:252
 Benefits,text,,js/ledger/3-render.js:450
 Best,text,,js/ledger/3-render.js:165
-"Better Portuguese, and the dynamite range",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:10
+"Better Portuguese, and the dynamite range",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:14
 Bicycle,text,Catalog,js/catalog.js:254
 Bigger pool,text,,js/ledger/6-gm.js:259
 Billie Adler,text,Adventure: km-leap; Enemy: Billie Adler,js/adventures.js:221 js/npcs.js:810
@@ -838,7 +838,7 @@ Breathes underwater; a simple action swims 10 ft.,text,Enemy: Deep One; Enemy: G
 Breathes underwater; a simple action swims 20 ft. Can’t move on land.,text,Enemy: La Sirene,js/npcs.js:551
 Bright Light,text,Enemy: Wraith of the Immemorial City,js/npcs.js:547
 Brilliant Insight,text,Catalog,js/catalog.js:75 js/demo.js:5 js/ledger/1-state.js:18
-Bring an investigator to a new campaign,text,What's new: 2026-10-21-bring,js/whatsnew.js:70
+Bring an investigator to a new campaign,text,What's new: 2026-10-21-bring,js/whatsnew.js:74
 Bring an investigator you already have,text,,js/ledger/4-creator.js:56 js/ledger/4-creator.js:57 help.html:95
 Bring back older entries,text,,js/ledger/1-state.js:195 js/ledger/3-render.js:248
 Bring over,text,,js/ledger/4-creator.js:58
@@ -1001,7 +1001,7 @@ Choose a skill…,text,,js/ledger/3-render.js:372
 Choose a vehicle first.,text,,js/ledger/5-events.js:93
 Choose a vehicle…,text,,js/ledger/3-render.js:348
 Choose a weapon first.,text,,js/ledger/5-events.js:95
-"Choose Adventures you’ve played in the menu under your icon to mark the published adventures you’ve played or run as GM, whether or not they were in a campaign here. Only you see the list. In a campaign’s Journal, Add to your list puts an adventure on it in one tap.",text,What's new: 2026-11-25-played,js/whatsnew.js:32
+"Choose Adventures you’ve played in the menu under your icon to mark the published adventures you’ve played or run as GM, whether or not they were in a campaign here. Only you see the list. In a campaign’s Journal, Add to your list puts an adventure on it in one tap.",text,What's new: 2026-11-25-played,js/whatsnew.js:36
 Choose an archetype,text,,js/ledger/4-creator.js:81
 "Choose an archetype (under Player, archetype &amp; XP) to pick knacks from its list.",text,,js/ledger/3-render.js:332
 Choose an archetype first.,text,,js/ledger/2-rules.js:52
@@ -1150,6 +1150,7 @@ Copy as text,text,,js/ledger/6-gm.js:443
 Copy link,text,,js/home.js:274 js/home.js:315
 "Copy one of your investigators from another campaign, with their skills, knacks, XP, gear, money, injuries and portrait. They start a fresh session here. The original stays in its campaign.",text,,js/ledger/4-creator.js:57
 Core Rulebook,text,Adventure: core,js/adventures.js:5 js/home.js:173 js/ledger/4-creator.js:125 help.html:167
+Core Rulebook errata 1.31,text,What's new: 2026-12-05-errata,js/whatsnew.js:10
 Corpse Frenzy,text,Enemy,js/npcs.js:18
 Corsair of Leng,text,Adventure: dk-manifest; Enemy: Corsair of Leng,js/adventures.js:136 js/npcs.js:678
 costs nothing,text,,js/home.js:434 js/home.js:435
@@ -1236,7 +1237,7 @@ Current adventure,text,,js/ledger/6-gm.js:98 js/ledger/6-gm.js:397
 Curse,text,Tome: The Thibodeaux-Landry Recipes,js/tomes.js:63
 Curse of Enervation,text,Enemy: Priest of the Empty Sky,js/npcs.js:840
 Curse of the Canal,text,Adventure: sn-canal,js/adventures.js:103
-"Custom enemies, pictures and groups",text,What's new: 2026-10-24-enemies,js/whatsnew.js:64
+"Custom enemies, pictures and groups",text,What's new: 2026-10-24-enemies,js/whatsnew.js:68
 custom enemy,text,,js/ledger/6-gm.js:160
 Custom enemy,text,,js/ledger/6-gm.js:170 js/ledger/6-gm.js:408 help.html:121
 Dagger,text,Catalog: Dagger,js/catalog.js:225 js/demo.js:5
@@ -1340,7 +1341,7 @@ Disadvantage on everything in sunlight.,text,Enemy,js/npcs.js:16
 "Discard 1 die. If you have none, add 1 to trauma rolls for the rest of the session.",text,,js/ledger/1-state.js:76
 "Discard all dice. If you have none, add 1 to trauma rolls for the rest of the session.",text,,js/ledger/1-state.js:77
 Discordant Notes,text,Catalog,js/catalog.js:115
-Dismiss,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:93
+Dismiss,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:97
 Dispersed,text,Enemy: Omniphagous Fungi,js/npcs.js:306
 Dissection Kit,text,Catalog,js/catalog.js:252
 Disturbance in the Deep,text,Adventure: dk-deep,js/adventures.js:151
@@ -1378,7 +1379,7 @@ Dreamlands mysteries,text,Enemy: Red-footed Wamp; Enemy: The Sculptor of Talario
 Dreamlands Wanderer,text,Enemy: Maximillious Brook,js/npcs.js:821
 Dreams and Nightmares,text,Enemy: Isellia,js/npcs.js:806
 Dreams and Plans,text,Adventure: km-leap,js/adventures.js:219
-Dreams of Kingsport,text,Adventure: dk; What's new: 2026-11-27-kingsport,js/adventures.js:9 js/whatsnew.js:18 help.html:101
+Dreams of Kingsport,text,Adventure: dk; What's new: 2026-11-27-kingsport,js/adventures.js:9 js/whatsnew.js:22 help.html:101
 Dreams of Shrouded Silk,text,Adventure: km-silk; Enemy: Hune-Mist Fledgling Swarm; Enemy: Maximillious Brook; Enemy: Irving Windermere,js/adventures.js:223 js/npcs.js:814 js/npcs.js:820 js/npcs.js:827 js/npcs.js:831 js/npcs.js:835 js/npcs.js:839
 Drifter,text,Enemy: Drifter,js/npcs.js:65
 Drinker of Life,text,Enemy: Drinker of Life,js/npcs.js:309
@@ -1457,7 +1458,7 @@ Enchanted weapons and faith or spell knacks get past its Ethereal.,text,Enemy: W
 Enchanted weapons and faith or spell knacks get past its Incorporeal.,text,Enemy: Snake Spirit,js/npcs.js:476
 Encounter,text,,js/ledger/3-render.js:29 js/ledger/6-gm.js:407
 Encounter in the Night,text,Adventure: km-harbor,js/adventures.js:213
-Encounter tab,text,What's new: 2026-11-12-enctab,js/whatsnew.js:45
+Encounter tab,text,What's new: 2026-11-12-enctab,js/whatsnew.js:49
 Encountered,text,,js/ledger/6-gm.js:262 help.html:121
 Encountered {enemy},text,,js/ledger/6-gm.js:468
 End fight,text,,js/ledger/6-gm.js:404
@@ -1549,6 +1550,7 @@ Fades into smoke and vanishes as soon as it’s wounded.,text,Enemy,js/npcs.js:2
 Fair-Weather Friend,text,Enemy: Irving Windermere,js/npcs.js:828
 Faith,text,"Ritual, relic or favor: Restorative Healing",js/extras.js:25
 "Faith, Spell. Complex Lore action: everyone else within 20 ft takes 1 damage and can’t react until the end of the next turn. With 2+ successes you choose who’s affected.",text,Catalog,js/catalog.js:121 js/demo.js:5
+"Faith, Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.",text,Catalog,js/catalog.js:175
 Faith. A simple action lets a weapon bypass protection against mundane weapons for the scene.,text,Enemy: Incarnation of Ekwensu,js/npcs.js:362
 Faith. Complex Lore action on himself or someone within 10 ft: heal up to 3 damage; with 3+ successes they also add dice equal to the damage healed.,text,Enemy: Father Mateo Castile,js/npcs.js:112
 "Faith. Complex Lore action on someone within 30 ft: unless they pass a Resolve reaction, they suffer a trauma (+2 to the roll), and 1 horror if it’s 5 or more.",text,Enemy: Iroko Spirit,js/npcs.js:369
@@ -1627,7 +1629,7 @@ Fine Clothing,text,Catalog,js/catalog.js:252
 Fine Heavy Clothes,text,House rule: universalAmmo,js/house-rules.js:12
 Finest Mind Goes Missing!,text,Adventure: tf-mind,js/adventures.js:38
 Fingerprint Kit,text,Catalog,js/catalog.js:252
-"Finish a campaign, and GM tools for the owner",text,What's new: 2026-10-24-finish,js/whatsnew.js:67
+"Finish a campaign, and GM tools for the owner",text,What's new: 2026-10-24-finish,js/whatsnew.js:71
 Finish the campaign,text,,js/ledger/6-gm.js:372
 Finished,text,,js/ledger/6-gm.js:94
 Finisher (+1 damage per injury the target has). Barb (2+ successes hooks the target; freeing them takes breaking the line with a complex Agility or Wits action). Haul In (a complex Athletics action pulls a hooked target 5 ft per die).,text,Catalog: Harpoon,js/catalog.js:237
@@ -1783,8 +1785,8 @@ GM PIN removed. The next GM can set their own.,text,,js/ledger/5-events.js:186
 GM PIN set,text,,js/ledger/5-events.js:183
 GM PIN set. The GM tools are unlocked on this device.,text,,js/ledger/5-events.js:183
 GM tools unlocked on this device.,text,,js/ledger/5-events.js:184
-"GMs can add their own enemies with a name, type, notes and a picture, give pictures to the people the party meets, and let one enemy card stand for a group with Encountered and Defeated counters. Enemies marked dead stay in the Journal.",text,What's new: 2026-10-24-enemies,js/whatsnew.js:65
-"GMs can now add all 51 creatures from The Thompson Files, with their dice pools, abilities and page numbers. A new Adventures section in the GM tab lists the published adventures from the books your group owns: a short summary, scenes to tick off, and a Start this adventure button that sets everything up, hidden until you show it. Players see which adventures you’ve played in the Journal.",text,What's new: 2026-11-25-thompson,js/whatsnew.js:36
+"GMs can add their own enemies with a name, type, notes and a picture, give pictures to the people the party meets, and let one enemy card stand for a group with Encountered and Defeated counters. Enemies marked dead stay in the Journal.",text,What's new: 2026-10-24-enemies,js/whatsnew.js:69
+"GMs can now add all 51 creatures from The Thompson Files, with their dice pools, abilities and page numbers. A new Adventures section in the GM tab lists the published adventures from the books your group owns: a short summary, scenes to tick off, and a Start this adventure button that sets everything up, hidden until you show it. Players see which adventures you’ve played in the Journal.",text,What's new: 2026-11-25-thompson,js/whatsnew.js:40
 Gnorri,text,Enemy: Gnorri,js/npcs.js:253
 Go to My campaigns,text,,js/ledger/3-render.js:417
 Going in for the Kill,text,Enemy: Spider of Leng,js/npcs.js:686
@@ -1990,7 +1992,7 @@ Immune to Death,text,Enemy: The Dreaming Child,js/npcs.js:754
 "Immune to injuries from poison, venom or disease.",text,Enemy: Hornfrog,js/npcs.js:751
 Improve {skill},text,,js/ledger/3-render.js:165
 Improved Come and Get Me,text,Catalog,js/catalog.js:41
-"Improved Portuguese translation, plus a fix to the stick of dynamite’s range.",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:11
+"Improved Portuguese translation, plus a fix to the stick of dynamite’s range.",text,What's new: 2026-11-28-portuguese,js/whatsnew.js:15
 Improved Tracker,text,Catalog,js/catalog.js:49
 Improvisation,text,Enemy: Lola Hayes,js/npcs.js:586
 Improvised Shield,text,Catalog,js/catalog.js:250
@@ -2017,9 +2019,9 @@ In the Central Business District,text,Adventure: sn-guitar,js/adventures.js:120
 In the Central Market district,text,Adventure: tf-market,js/adventures.js:37
 "In the Dreamlands, by the sea",text,Adventure: km-leap,js/adventures.js:222
 "In the Dreamlands, when someone within 100 ft uses a spell or inspiration ability, a Lore reaction makes it fail; then he suffers 1 horror.",text,Enemy: Luke Robinson,js/npcs.js:608
-"In the GM tab, name the current adventure next to the scene. Clues you reveal, enemies you show and people the party meets are then filed under that adventure and the session, and the top of the Journal lets everyone switch between This session, This adventure and Everything.",text,What's new: 2026-11-12-adventure,js/whatsnew.js:51
+"In the GM tab, name the current adventure next to the scene. Clues you reveal, enemies you show and people the party meets are then filed under that adventure and the session, and the top of the Journal lets everyone switch between This session, This adventure and Everything.",text,What's new: 2026-11-12-adventure,js/whatsnew.js:55
 "In the Library, with the Claws",text,Adventure: dk-ulthar,js/adventures.js:183
-"In Tomes, relics & debts, pick any of the Core Rulebook’s tomes to see its rarity, knowledge bonus and spells in short, and mark when the investigator can read it. Tomes appear on the printable sheet too. GMs also get the creatures from the book’s adventure in the enemy list.",text,What's new: 2026-11-12-tomes,js/whatsnew.js:55
+"In Tomes, relics & debts, pick any of the Core Rulebook’s tomes to see its rarity, knowledge bonus and spells in short, and mark when the investigator can read it. Tomes appear on the printable sheet too. GMs also get the creatures from the book’s adventure in the enemy list.",text,What's new: 2026-11-12-tomes,js/whatsnew.js:59
 In-game date,text,,js/ledger/6-gm.js:449
 Incarnation of Ekwensu,text,Enemy: Incarnation of Ekwensu,js/npcs.js:359
 Incendiary Fervor,text,Enemy: Queen’s Knight,js/npcs.js:223
@@ -2132,7 +2134,7 @@ Joined {when} · last seen {seen} · owns {owns} · in {inn},text,,js/admin.js:1
 Joined from {campaign},text,,js/ledger/4-creator.js:39
 Jonas’s half sister; Wally’s mother,text,Adventure: km-harbor,js/adventures.js:215
 Journal,text,,js/ledger/3-render.js:29 help.html:112
-Journal by adventure and session,text,What's new: 2026-11-12-adventure,js/whatsnew.js:49
+Journal by adventure and session,text,What's new: 2026-11-12-adventure,js/whatsnew.js:53
 Just a Child,text,Enemy: Enthralled Child,js/npcs.js:740
 "Just after molting it loses Major NPC and Chitin Guard, with a dice pool maximum of 2.",text,Enemy: Neph,js/npcs.js:667
 Just fixing a mistake (free),text,,js/ledger/3-render.js:317
@@ -2150,7 +2152,7 @@ Killing Blow,text,Catalog,js/catalog.js:139
 Kingsport and the Dreamlands,text,Adventure: km-silk,js/adventures.js:223
 Kingsport harbour,text,,js/demo.js:5 js/demo.js:50
 Kingsport mysteries,text,"Enemy: Woodward Heir; Enemy: The Fortune Teller; Enemy: Mutated Deep One; Enemy: Phoebe Nikolaou, Emergent Witch",js/npcs.js:616 js/npcs.js:621 js/npcs.js:626 js/npcs.js:632 js/npcs.js:637 js/npcs.js:642 js/npcs.js:647 js/npcs.js:653
-Kingsport Mysteries,text,Adventure: km; What's new: 2026-11-28-kingsport-mysteries,js/adventures.js:10 js/whatsnew.js:14
+Kingsport Mysteries,text,Adventure: km; What's new: 2026-11-28-kingsport-mysteries,js/adventures.js:10 js/whatsnew.js:18
 "Kingsport’s children are leaping from the cliffs into a sea cave and landing unharmed. A struggling stage magician hires the investigators to learn the trick, but a Dreamlands sorcerer is trapping the children’s dreaming selves in an endless fall, with a twelve-year-old girl forced to help her.",text,Adventure: km-leap,js/adventures.js:218
 Kiss of Brine,text,Tome: Tome of Oceiros,js/tomes.js:51
 kit,text,,js/ledger/2-rules.js:76
@@ -2261,7 +2263,7 @@ Lodge aspirant; a dropout and schemer,text,Adventure: am-thrice,js/adventures.js
 Lodging,text,Catalog,js/catalog.js:337 js/ledger/3-render.js:224
 Lola Hayes,text,Adventure: sn-krewe; Enemy: Lola Hayes,js/adventures.js:95 js/npcs.js:584
 Lola’s assistant; secretly leads the Krewe of the Veiled King,text,Adventure: sn-krewe,js/adventures.js:95
-Longer session summaries,text,What's new: 2026-11-12-recap,js/whatsnew.js:57
+Longer session summaries,text,What's new: 2026-11-12-recap,js/whatsnew.js:61
 Longing,text,,js/ledger/1-state.js:86
 Lord of Spirits,text,Enemy: Hantu Tiga Ganda,js/npcs.js:293
 Lore,text,Catalog,js/catalog.js:268 js/ledger/1-state.js:20 js/ledger/6-gm.js:276
@@ -2424,7 +2426,7 @@ Multiclassed into {trait} (20 XP): dice pool max {n},text,,js/ledger/2-rules.js:
 Multiclassed within {archetype},text,,js/ledger/3-render.js:324
 "Multiclassed within {trait} (20 XP): dice pool max {n}, more knacks",text,,js/ledger/2-rules.js:58
 Multiclassed: {archetype},text,,js/ledger/3-render.js:324
-Multiclassing and unique injuries,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:73
+Multiclassing and unique injuries,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:77
 "Multiclassing opens at {at} XP spent ({n} to go): 20 XP for +1 dice pool max and a second archetype, or more knacks in your own.",text,,js/ledger/3-render.js:327
 Multiclassing opens once {n} XP has been spent.,text,,js/ledger/2-rules.js:53
 "Multiclassing: once an investigator has spent 125 XP, the XP section offers <b>Multiclass · 20 XP</b>. It raises the dice pool maximum by 1 (on the sheet, the party view and the printable sheet) and adds either a second archetype, whose knacks and skill limits become available too, or, staying in the same archetype, room for 2 more tier 1 knacks and 1 more of tiers 2 to 4. The owner, or a GM allowed to edit every investigator, can undo it.",text,,help.html:94
@@ -2497,7 +2499,7 @@ Never Give Up,text,Catalog,js/catalog.js:43
 Never Lost,text,Enemy: Gnorri,js/npcs.js:254
 Never slowed by terrain or doors. Can’t be injured.,text,Enemy,js/npcs.js:21
 Never without a Muse,text,Catalog,js/catalog.js:96
-New,text,What's new; What's new: 2026-10-19-multiclass,js/whatsnew.js:4 js/whatsnew.js:93 js/whatsnew.js:96 js/whatsnew.js:98 help.html:170
+New,text,What's new; What's new: 2026-10-19-multiclass,js/whatsnew.js:4 js/whatsnew.js:97 js/whatsnew.js:100 js/whatsnew.js:102 help.html:170
 New campaign,text,,js/home.js:241 js/home.js:258
 New GM PIN,text,,js/ledger/3-render.js:295 js/ledger/3-render.js:297
 New investigator,text,,help.html:50 help.html:102
@@ -2509,23 +2511,23 @@ New session started for everyone.,text,,js/ledger/5-events.js:37
 New session: insight refilled,text,,js/ledger/2-rules.js:44
 "New session: insight refilled, habitual and lucky items ready.",text,,js/ledger/5-events.js:118
 New username,text,,js/admin.js:117
-"New: add the Core Rulebook’s tomes to a sheet, with their spells in short.",text,What's new: 2026-11-12-tomes,js/whatsnew.js:54
-New: an Encounter tab puts the investigators and the enemies in one place during a fight.,text,What's new: 2026-11-12-enctab,js/whatsnew.js:46
-"New: Arkham Mysteries’ adventures, enemies and tome for GMs.",text,What's new: 2026-11-25-arkham-mysteries,js/whatsnew.js:27
-"New: Dreams of Kingsport, with the Dreamer archetype, Dreamlands foes, favors, relics and adventures.",text,What's new: 2026-11-27-kingsport,js/whatsnew.js:19
-"New: keep your own list of the adventures you’ve played, in any campaign or none.",text,What's new: 2026-11-25-played,js/whatsnew.js:31
-New: Kingsport Mysteries’ three adventures and their enemies and allies for GMs.,text,What's new: 2026-11-28-kingsport-mysteries,js/whatsnew.js:15
-"New: plan purchases with a shopping list, and undo any purchase.",text,What's new: 2026-11-08-shopping,js/whatsnew.js:61
-"New: Songs of New Orleans, with the Musician archetype, rituals, favors, gear, enemies and adventures.",text,What's new: 2026-11-27-new-orleans,js/whatsnew.js:23
-"New: spend dice, take damage, mark ammo and add injuries right on the Encounter tab.",text,What's new: 2026-11-15-fight,js/whatsnew.js:39
-"New: the GM can name the current adventure, and the Journal can show just this adventure or this session.",text,What's new: 2026-11-12-adventure,js/whatsnew.js:50
-"New: The Thompson Files’ creatures and adventures for GMs, plus a Books we own setting.",text,What's new: 2026-11-25-thompson,js/whatsnew.js:35
+"New: add the Core Rulebook’s tomes to a sheet, with their spells in short.",text,What's new: 2026-11-12-tomes,js/whatsnew.js:58
+New: an Encounter tab puts the investigators and the enemies in one place during a fight.,text,What's new: 2026-11-12-enctab,js/whatsnew.js:50
+"New: Arkham Mysteries’ adventures, enemies and tome for GMs.",text,What's new: 2026-11-25-arkham-mysteries,js/whatsnew.js:31
+"New: Dreams of Kingsport, with the Dreamer archetype, Dreamlands foes, favors, relics and adventures.",text,What's new: 2026-11-27-kingsport,js/whatsnew.js:23
+"New: keep your own list of the adventures you’ve played, in any campaign or none.",text,What's new: 2026-11-25-played,js/whatsnew.js:35
+New: Kingsport Mysteries’ three adventures and their enemies and allies for GMs.,text,What's new: 2026-11-28-kingsport-mysteries,js/whatsnew.js:19
+"New: plan purchases with a shopping list, and undo any purchase.",text,What's new: 2026-11-08-shopping,js/whatsnew.js:65
+"New: Songs of New Orleans, with the Musician archetype, rituals, favors, gear, enemies and adventures.",text,What's new: 2026-11-27-new-orleans,js/whatsnew.js:27
+"New: spend dice, take damage, mark ammo and add injuries right on the Encounter tab.",text,What's new: 2026-11-15-fight,js/whatsnew.js:43
+"New: the GM can name the current adventure, and the Journal can show just this adventure or this session.",text,What's new: 2026-11-12-adventure,js/whatsnew.js:54
+"New: The Thompson Files’ creatures and adventures for GMs, plus a Books we own setting.",text,What's new: 2026-11-25-thompson,js/whatsnew.js:39
 Newest first,text,,js/admin.js:109
 Next picture,text,,js/avatar.js:79
 Next session,text,,js/home.js:228 js/home.js:283 js/ledger/3-render.js:36 js/ledger/6-gm.js:380 help.html:104 help.html:119
 Next session cleared.,text,,js/home.js:559 js/ledger/6-gm.js:504
 Next session set for {when}.,text,,js/home.js:529 js/ledger/6-gm.js:503
-"Next to Party, the Encounter tab shows every investigator (dice, horror and injuries) beside the enemies the GM is showing, under the scene and turn tracker. Tap an investigator to open their sheet. Enemies that are dead or out drop off but stay in the Journal.",text,What's new: 2026-11-12-enctab,js/whatsnew.js:47
+"Next to Party, the Encounter tab shows every investigator (dice, horror and injuries) beside the enemies the GM is showing, under the scene and turn tracker. Tap an investigator to open their sheet. Enemies that are dead or out drop off but stay in the Journal.",text,What's new: 2026-11-12-enctab,js/whatsnew.js:51
 "Next turn, spend half your dice moving away from all opponents by the safest route.",text,Catalog,js/catalog.js:194
 "Next turn, you can’t interact with, respond to or attack anything supernatural.",text,Catalog,js/catalog.js:200
 "Next, {name} moves over to your account.",text,,js/home.js:205
@@ -2650,15 +2652,15 @@ On death it bursts into a 10 ft cloud: anyone else starting a turn in it or ente
 "On first sight, and the turn after it shifts: pass a Resolve action next turn or suffer 2 horror.",text,Enemy: Hantu Tiga Ganda,js/npcs.js:292
 "On iPhone and iPad, notifications work in the installed app. Choose <b>Install app</b> in the menu under your icon, open the ledger from your home screen, then turn them on here.",text,,js/home.js:112
 On Orleans Street near Rampart,text,Adventure: sn-deep,js/adventures.js:102
-"On the Encounter tab, your investigators now have the fight controls: spend and refill dice, take damage, heal, strain, horror and insight, ammo and reloads, and adding injuries and traumas, next to their skill ratings. Your own investigators come first, and a GM who can edit every investigator gets the controls for all of them.",text,What's new: 2026-11-15-fight,js/whatsnew.js:40
+"On the Encounter tab, your investigators now have the fight controls: spend and refill dice, take damage, heal, strain, horror and insight, ammo and reloads, and adding injuries and traumas, next to their skill ratings. Your own investigators come first, and a GM who can edit every investigator gets the controls for all of them.",text,What's new: 2026-11-15-fight,js/whatsnew.js:44
 On the manor grounds,text,Adventure: dk-son,js/adventures.js:144
 On the Marigny riverfront,text,Adventure: sn-comet,js/adventures.js:114
-"On the New investigator tab, copy an investigator you play in another campaign, with their skills, knacks, XP, gear, injuries and portrait. Recent now keeps 100 entries, and Full history shows everything an investigator has done, session by session.",text,What's new: 2026-10-21-bring,js/whatsnew.js:71
+"On the New investigator tab, copy an investigator you play in another campaign, with their skills, knacks, XP, gear, injuries and portrait. Recent now keeps 100 entries, and Full history shows everything an investigator has done, session by session.",text,What's new: 2026-10-21-bring,js/whatsnew.js:75
 On the South Shore boardwalk,text,Adventure: dk-icon,js/adventures.js:168
 On this device,text,,js/home.js:250
 On this page,text,,help.html:41
 On your list,text,,js/ledger/6-gm.js:116
-"Once an investigator has spent 125 XP, the XP section offers multiclassing: +1 dice pool maximum and a second archetype or more knacks. The injury pickers now include the book’s unique injuries: Burned, Choking and Sickened.",text,What's new: 2026-10-19-multiclass,js/whatsnew.js:74
+"Once an investigator has spent 125 XP, the XP section offers multiclassing: +1 dice pool maximum and a second archetype or more knacks. The injury pickers now include the book’s unique injuries: Burned, Choking and Sickened.",text,What's new: 2026-10-19-multiclass,js/whatsnew.js:78
 "Once per encounter, a complex Melee Combat action on an engaged foe: they suffer the Sickened injury, and again at the start of each later scene unless they pass a difficult Athletics action. It lasts until they pass one, get faith or spell healing, or die.",text,Enemy: Snake Spirit,js/npcs.js:475
 "Once per encounter, a Melee Combat action gives an engaged target the Sickened injury unless they react to avoid it. Each new scene they must pass an Athletics action or be Sickened again, until cured (witch hazel poultice cures it).",text,Enemy: Children of Yig,js/npcs.js:119
 "Once per round, a complex Agility action: one engaged target passes an Agility or Athletics reaction or is entangled (no moving until they disengage). +1 die when attacking an entangled target.",text,Enemy: Web-spinner,js/npcs.js:722
@@ -2766,7 +2768,7 @@ On your list,text,,js/ledger/6-gm.js:116
 "Once per session, complex Resolve action: restore your pool limit to its maximum. With 2+ successes, also heal one injury.",text,Catalog,js/catalog.js:85
 "Once per session, difficult complex Lore action: opens a gate to a Dreamlands place you choose for 4d6 hours (the GM rolls); nothing can close it early.",text,Tome: My Steps in Dreaming Lands,js/tomes.js:87
 "Once per session, difficult Lore action: suffer 1d3 horror, then until the end of the next scene reroll dice equal to your horror dice limit on complex Lore or Knowledge actions. Three casting together: one step easier, but each suffers 1d3+2 horror.",text,Tome: Ars Magnum Oculus,js/tomes.js:56
-"Once per session, pick a character in the scene: until the end of the scene +2 to each die on reactions to avoid their attacks and effects, but you suffer 1 horror whenever you become engaged with them.",text,Catalog,js/catalog.js:84
+"Once per session, pick a character in the scene: until the end of the scene, +2 to each die on reactions to avoid their attacks and effects, but you suffer 1 horror whenever you become engaged with them.",text,Catalog,js/catalog.js:84
 "Once per session, she suffers 1 horror to bring an engaged character’s horror dice limit to 0; they then have disadvantage on everything for the rest of the scene.",text,Enemy: Nancy “Granny” Orne,js/npcs.js:603
 "Once per session, very difficult Lore action: curse a character (they gain Creatures of the Deep and attack Deep Ones with disadvantage). Once a day they may try a very difficult Resolve or Lore action to lift it; after 1d3+3 days they become a Deep One.",text,Enemy: Hunting Deep One,js/npcs.js:174
 "Once per turn after a claw hit, it may claw the same target again.",text,Enemy: Child of Blood,js/npcs.js:557
@@ -2776,13 +2778,13 @@ On your list,text,,js/ledger/6-gm.js:116
 "Once per turn, a complex Presence action lets allied spirits within 30 ft move 20 ft for free and make their next complex action with advantage.",text,Enemy: Hantu Tiga Ganda,js/npcs.js:293
 "Once per turn, a complex Presence action on a character (a different one each turn if it can): unless they pass a Resolve reaction, they suffer the Longing trauma.",text,"Enemy: The Stranger, Herald of Hastur",js/npcs.js:581
 "Once per turn, a simple action puts a floating yellow sign anywhere in the scene: everyone else within 10 ft has disadvantage on attacks and +2 on trauma rolls. A magic weapon or damaging spell destroys a sign with any hit, and that deals it 1d3 damage that nothing reduces.",text,"Enemy: The Stranger, Herald of Hastur",js/npcs.js:578
+"Once per turn, a simple action targets one opponent within 20 ft, who makes a Wits reaction; on a failure, during their next turn they’re sure another investigator is a shadow about to kill them.",text,Enemy: Shadows of the Labyrinth,js/npcs.js:203
 "Once per turn, a simple action vanishes it and it reappears up to 50 ft away.",text,Enemy: Pocong,js/npcs.js:288
 "Once per turn, a simple action: everyone who hears it must pass a Resolve action at the start of their next turn or suffer 1d3 horror.",text,Enemy: Snake Spirit,js/npcs.js:474
 "Once per turn, against an engaged character who hurt him this round (damage, horror, injury or trauma): a complex Melee Combat action deals 3 damage, and armor that stops any of it is destroyed.",text,"Enemy: Wally Rigg, Unleashed",js/npcs.js:787
 "Once per turn, if it has horror, a simple action heals up to its horror limit; then one character it sees within 45 ft passes a Resolve reaction or suffers 1 horror per horror healed and 1 damage per 2.",text,Enemy: The Dreaming Child,js/npcs.js:755
 "Once per turn, if not engaged, a free action moves it up to 20 ft.",text,Enemy,js/npcs.js:45
 "Once per turn, if not engaged, moves up to 20 ft as a free action.",text,Enemy: Wild or Guard Dog,js/npcs.js:93
-"Once per turn, a simple action on one opponent within 20 ft makes a Wits reaction; on a failure, during their next turn they’re sure another investigator is a shadow about to kill them.",text,Enemy: Shadows of the Labyrinth,js/npcs.js:203
 "Once per turn, reroll a reaction to avoid a melee attack.",text,Catalog,js/catalog.js:149
 "Once per turn, reroll a reaction to avoid a ranged attack.",text,Catalog,js/catalog.js:127
 "Once per turn, reroll a reaction to spot a lie or resist being charmed.",text,Catalog,js/catalog.js:129
@@ -3263,8 +3265,9 @@ Round {n},text,,js/ledger/6-gm.js:81
 Rowboat,text,Catalog,js/catalog.js:254
 "Rugged clothes, smith’s or woodcutter’s tools. Tough hide: −1 damage from attacks (minimum 1).",text,Enemy: Bultungin,js/npcs.js:358
 Rule,text,,js/home.js:437
+Rules updated to the official errata (version 1.31).,text,What's new: 2026-12-05-errata,js/whatsnew.js:11
 Run Li’s Noodle Parlor; parents of the missing sisters,text,Adventure: km-silk,js/adventures.js:227
-Run the whole fight from the Encounter tab,text,What's new: 2026-11-15-fight,js/whatsnew.js:38
+Run the whole fight from the Encounter tab,text,What's new: 2026-11-15-fight,js/whatsnew.js:42
 Runed Flock,text,Adventure: dk-flock,js/adventures.js:157
 Runs a funeral home,text,Adventure: am-thrice,js/adventures.js:89
 Runs Hadley Industries,text,Adventure: tf-grandma,js/adventures.js:71
@@ -3339,7 +3342,7 @@ Second archetype,text,,js/ledger/3-render.js:328
 "Secrets, plans, NPC motives…",text,,js/ledger/6-gm.js:451
 "See and use the GM tab (encounters, clues, notes, the turn tracker) alongside the GM, without being the GM.",text,,js/home.js:298
 See the full picture,text,,js/ledger/3-render.js:63 js/ledger/6-gm.js:145 js/ledger/7-boot.js:26 js/ledger/7-boot.js:36
-See what’s new,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:93
+See what’s new,text,What's new: 2026-10-19-multiclass,js/whatsnew.js:97
 "Seeing a sign of the Elder Things gives her disadvantage on everything, and she must try to destroy it.",text,Enemy: Lady,js/npcs.js:651
 Seeing a sign of the Elder Things gives it disadvantage on everything and it tries to destroy the sign and whoever carries it.,text,Enemy: Shoggoth,js/npcs.js:181
 Seeker,text,Archetype: Seeker,js/catalog.js:13 js/demo.js:5 js/ledger/1-state.js:18 js/ledger/1-state.js:21
@@ -3408,7 +3411,7 @@ Shipping magnate who returned from a trip changed,text,Adventure: sn-comet,js/ad
 Shocked,text,,js/ledger/1-state.js:76 js/ledger/1-state.js:82 js/ledger/1-state.js:83 js/ledger/2-rules.js:37
 Shoggoth,text,Enemy: Shoggoth,js/npcs.js:178
 Shopping list,text,,js/ledger/3-render.js:369
-Shopping list and Undo,text,What's new: 2026-11-08-shopping,js/whatsnew.js:60
+Shopping list and Undo,text,What's new: 2026-11-08-shopping,js/whatsnew.js:64
 Show,text,,js/ledger/6-gm.js:349
 Show {n} more,text,,js/ledger/3-render.js:245
 Show fewer,text,,js/ledger/3-render.js:246
@@ -3502,7 +3505,7 @@ Something's broken or I have an idea.,text,,help.html:160
 Song of Horror,text,Enemy: Sea Singer,js/npcs.js:247
 Song of the Elders,text,Enemy: Sea Singer,js/npcs.js:248
 Song of the Sea,text,Enemy: Sea Singer,js/npcs.js:246
-Songs of New Orleans,text,Adventure: sn; What's new: 2026-11-27-new-orleans,js/adventures.js:8 js/whatsnew.js:22
+Songs of New Orleans,text,Adventure: sn; What's new: 2026-11-27-new-orleans,js/adventures.js:8 js/whatsnew.js:26
 Sonic Sensitivity,text,Enemy: Trylogog Swarm; Enemy: La Lechuza,js/npcs.js:191 js/npcs.js:444
 Soothing Song,text,Catalog,js/catalog.js:110
 "Sorcery, Hyperborea, Yith, the City of the Great Race",text,Tome: Pnakotic Manuscripts,js/tomes.js:31
@@ -3530,7 +3533,6 @@ Spell. Complex Lore action on a target within 100 ft: they and everyone within 2
 Spell. Complex Lore action on a target within 50 ft: 1 damage per success; 3+ damage after reductions also Burns them.,text,Enemy: Queen’s Knight,js/npcs.js:222
 Spell. Complex Lore action on a target within 50 ft: 2 damage plus 1 damage and 1 horror per success; each 6 also hits another target within 20 ft of the first.,text,Enemy: Staff of Silenus,js/npcs.js:315
 Spell. Complex Lore action on a target within 50 ft: 2 damage plus 1 per two successes; two or more 6s also injure. Any 1s cost it 2 damage.,text,Enemy: Ethel Smith,js/npcs.js:505
-Spell. Once per session, complex Lore action on an NPC within 100 ft: they discard one die from their pool per success.,text,Catalog,js/catalog.js:59
 "Spell. Complex Lore action on an otherworldly Minor NPC within 20 ft: it returns to its world, barred for a month per success. Raise the difficulty once for a Major NPC, twice for a Monstrous one. A 1 costs you 1 horror; three 1s banish you too.",text,Catalog,js/catalog.js:54
 Spell. Complex Lore action on someone within 10 ft: they heal up to 3 damage; with 2+ successes their horror limit also drops by 1.,text,Enemy: Aziza,js/npcs.js:351
 "Spell. Complex Lore action on someone within 20 ft (with advantage if its tentacles hit them this turn): unless they pass a Resolve reaction, 3 damage and 2 horror, and it heals 2.",text,Enemy: The Haunter,js/npcs.js:479
@@ -3546,7 +3548,6 @@ Spell. Complex Lore action: someone who can hear and understand it may reroll up
 "Spell. Complex Lore action: someone within 50 ft takes 2 damage, and the Choking injury with 3+ successes. Each 1 costs it 1 horror; a trauma from casting chokes it instead.",text,Enemy: Wizard of Yog-Sothoth,js/npcs.js:402
 Spell. Complex Lore action: three torch-bright green spheres appear within 100 ft for the scene; anyone starting their turn in their light must pass a Resolve action or suffer 1 horror.,text,Enemy: Wizard of Yog-Sothoth,js/npcs.js:401
 "Spell. Complex Lore action: you or an ally within 30 ft becomes an untouchable, unseen mist that can pass through anything air can, until the end of the investigators’ next turn (five minutes in a narrative scene). Each extra success adds a target or a turn. Any 1s: 1 horror to you and each target.",text,Catalog,js/catalog.js:61
-Faith, Spell. Complex Presence action: you or an ally within 50 ft takes 1 less damage from everything (minimum 1) for the rest of the scene.,text,Catalog,js/catalog.js:175
 Spell. Complex Resolve action: invisible for the scene or until revealed.,text,Enemy: Servant of the Lurker,js/npcs.js:406
 Spell. Complex Wits action on someone in earshot (100 ft): 1 damage and 1 horror per success. Each 1 it rolls costs it 1 horror.,text,Enemy: Devotee of the Key,js/npcs.js:387
 Spell. Difficult Lore action: a spirit animates a nearby corpse as a Zombie. It doesn’t obey and attacks the living. Any 1s cost it 1 damage.,text,Enemy: Clarence Sullivan,js/npcs.js:497
@@ -3568,6 +3569,7 @@ Spell. Difficult Lore action: a spirit animates a nearby corpse as a Zombie. It 
 "Spell. Once per session, a Lore action: on a success, ask the GM for one clue about the scene or refill your insight to its limit. On a failure, suffer 1 horror.",text,Catalog,js/catalog.js:58
 "Spell. Once per session, a very difficult Lore action (difficult in a dream): someone in the scene must pass a Resolve or Lore reaction or become a Drinker of Life. An investigator is lost.",text,Enemy: Staff of Silenus,js/npcs.js:316
 "Spell. Once per session, complex Intuition action: summon and talk to the spirit of someone you knew. It’s invisible to others, passes through walls at walking speed and can scout and report back.",text,Catalog,js/catalog.js:57
+"Spell. Once per session, complex Lore action on an NPC within 100 ft: they discard one die from their pool per success.",text,Catalog,js/catalog.js:59
 "Spell. When hit, a Lore reaction stops the damage and injuries; if the attack would have dealt 3+, it’s knocked back 5 ft and prone.",text,Enemy: Devotee of the Key,js/npcs.js:388
 "Spell. When someone she can see trips or falls, a Lore reaction freezes them in midair, unable to move or speak, until they pass a complex Resolve action; then the fall continues.",text,Enemy: Isellia,js/npcs.js:808
 "Spell. When someone within 50 ft casts a spell, a Lore reaction (−1 to the die) makes it fail. A 1 costs it 1 horror.",text,Enemy,js/npcs.js:12
@@ -3746,7 +3748,7 @@ Tap <b>Add</b>. Arkham Horror RPG Ledger appears on your home screen and opens f
 Tap <b>Install app</b> or <b>Add to Home screen</b>.,text,,js/avatar.js:275
 "Tap a portrait, the campaign picture next to the campaign's name, or a handout to see it full size. Spend and refill dice, take damage and horror, record injuries and traumas, manage skills, knacks, weapons, gear and money, and spend XP. The <b>Recent</b> list shows what changed. <b>Open printable sheet</b> gives a print-ready copy (print on Letter paper with background graphics on); <b>Back</b> returns to the ledger. In the installed app on iPhone or iPad, <b>Print</b> opens the sheet in Safari (iOS 17 or later) and brings up the print screen, because the installed app can’t print.",text,,help.html:91
 Tap an investigator to open their sheet.,text,,js/ledger/3-render.js:47
-"Tap Plan next to Buy on the equipment, kit, weapon and knack pickers (or Plan purchases… in the XP section) to collect what you want and see the total in money and XP, and what you’d have left, before spending anything. Buy all buys the lot. After any purchase, a bar at the bottom offers Undo for a few seconds.",text,What's new: 2026-11-08-shopping,js/whatsnew.js:62
+"Tap Plan next to Buy on the equipment, kit, weapon and knack pickers (or Plan purchases… in the XP section) to collect what you want and see the total in money and XP, and what you’d have left, before spending anything. Buy all buys the lot. After any purchase, a bar at the bottom offers Undo for a few seconds.",text,What's new: 2026-11-08-shopping,js/whatsnew.js:66
 Tap the <b>Share</b> button (the square with an arrow) in Safari’s toolbar.,text,,js/avatar.js:274
 Tap the browser’s <b>⋮</b> menu (top right in Chrome).,text,,js/avatar.js:275
 Tapioca Showdown,text,Adventure: tf-market,js/adventures.js:34
@@ -3792,6 +3794,7 @@ That’s your own email.,text,,js/home.js:488
 The {n} campaigns they own go too.,plural,,js/admin.js:116
 "The <b>Gallery</b> at the bottom is for pictures from your games: art, the table, your minis. Anyone in the campaign can add pictures with a caption; tap one to see it full size and swipe through the rest. You can delete your own; the owner and GM can delete any. Clues and handouts the GM has revealed, enemies the GM is showing, the campaign tracker (in-game date, open threads, people met and places), and <b>Past sessions</b>: a recap of each finished session, with the GM's summary on top if they wrote one.",text,,help.html:113
 The Abyssal Pulpit,text,Adventure: am-road,js/adventures.js:81
+"The Adventurer can now raise Agility (not Intuition) to 3+, and the Hunter is capped at 2+ in Agility instead of Athletics; characters created before this keep their skill limits. Like a Rock is now a tier 4 Guardian knack, and a handful of knacks, weapons, gear and the strain rule match the errata wording. Thanks to a Portuguese-speaking player for applying it, along with more Portuguese fixes.",text,What's new: 2026-12-05-errata,js/whatsnew.js:12
 The Aftermath,text,Adventure: tick; Adventure: tf-fire; Adventure: tf-wood,js/adventures.js:15 js/adventures.js:22 js/adventures.js:52
 The alderman distrusts you: disadvantage on complex actions to influence them.,text,"Ritual, relic or favor: An Alderman’s Favor",js/extras.js:61
 "The alderman helps with city government: introductions, permits and red tape, and in a pinch bigger risks like getting you out of jail.",text,"Ritual, relic or favor: An Alderman’s Favor",js/extras.js:60
@@ -3843,7 +3846,7 @@ The GM is showing these.,text,,js/ledger/6-gm.js:358
 "The GM offers favors at the end of a session, after XP is earned. Accepting one costs its XP.",text,,js/ledger/3-render.js:461
 "The GM runs the GM tools. You can make yourself the GM, or hand it to a player.",text,,js/home.js:309
 The GM tools are the GM’s alone again.,text,,js/home.js:536
-"The GM’s summary for each session can now run to 10,000 characters, so there’s room for the whole story, not just the highlights.",text,What's new: 2026-11-12-recap,js/whatsnew.js:58
+"The GM’s summary for each session can now run to 10,000 characters, so there’s room for the whole story, not just the highlights.",text,What's new: 2026-11-12-recap,js/whatsnew.js:62
 The Greater Quarry,text,Adventure: dk-quarry,js/adventures.js:187
 The Hall of the Atlantic,text,Adventure: am-snake,js/adventures.js:75
 "The handwriting matches the ledger from the harbourmaster's office. It names a meeting ""beneath the lantern, when the tide is lowest.""",text,,js/demo.js:37
@@ -3876,7 +3879,7 @@ The Moonshiner’s Camp,text,Adventure: am-road,js/adventures.js:81
 The Mothman,text,Enemy: The Mothman,js/npcs.js:328
 The Music Flows Through You,text,Catalog,js/catalog.js:116
 The Nail,text,Enemy: Pontianak,js/npcs.js:285
-"The negative side of a personality trait only applies when a trauma triggers it. Under the trait on the sheet, mark when it’s triggered and how long it lasts; a new session clears it. The printable sheet has a Triggered box.",text,What's new: 2026-11-14-negative,js/whatsnew.js:43
+"The negative side of a personality trait only applies when a trauma triggers it. Under the trait on the sheet, mark when it’s triggered and how long it lasts; a new session clears it. The printable sheet has a Triggered box.",text,What's new: 2026-11-14-negative,js/whatsnew.js:47
 "The Neph, Rima and the Geysers, Asterias",text,Tome: Chronicle of the Neph,js/tomes.js:80
 "The Neph’s account of their near-apocalyptic victory over Asterias, carved into molted exoskeletons; the few human copies are hand-drawn and partly translated.",text,Tome: Chronicle of the Neph,js/tomes.js:81
 The Old Leeds House,text,Adventure: tf-devil,js/adventures.js:46 js/adventures.js:49
@@ -3915,7 +3918,7 @@ The story,text,,js/ledger/6-gm.js:26 js/ledger/6-gm.js:27
 "The Stranger, Herald of Hastur",text,"Adventure: sn-krewe; Enemy: The Stranger, Herald of Hastur",js/adventures.js:94 js/npcs.js:576
 The survey steamer supporting the dive,text,Adventure: dk-deep,js/adventures.js:156
 The Thompson Files,text,Adventure: tf,js/adventures.js:6
-"The Thompson Files, and published adventures",text,What's new: 2026-11-25-thompson,js/whatsnew.js:34
+"The Thompson Files, and published adventures",text,What's new: 2026-11-25-thompson,js/whatsnew.js:38
 The Thricefold Power,text,Adventure: am-thrice; Enemy: Clarence Sullivan; Enemy: Frank Cox; Enemy: Ethel Smith,js/adventures.js:85 js/npcs.js:496 js/npcs.js:499 js/npcs.js:503 js/npcs.js:507 js/npcs.js:510 js/npcs.js:513 js/npcs.js:517
 The Thunderbolt,text,"Ritual, relic or favor: The Thunderbolt",js/extras.js:34
 The Tick-Tock Club,text,Adventure: tick,js/adventures.js:15 js/adventures.js:18
@@ -3991,8 +3994,8 @@ Thrown Items,text,Enemy: Poltergeist,js/npcs.js:153
 Thrown Spear,text,Enemy: Neph,js/npcs.js:668
 Thrown Teeth,text,Enemy: Rat de Bois Garou,js/npcs.js:575
 "Thursday, October 13, 1927",text,,js/demo.js:5 js/demo.js:40
-"Tick Arkham Mysteries under Books we own in the GM tab to get its three adventures (The Ophidian’s Nightmare, One for the Road and The Thricefold Power), its 16 enemies with their dice pools and page numbers, and the Ars Magnum Oculus in the tomes list. People added by Start this adventure now keep the book’s note to you separately, so showing them to players doesn’t give anything away.",text,What's new: 2026-11-25-arkham-mysteries,js/whatsnew.js:28
-"Tick Kingsport Mysteries under Books we own in the GM tab to get its three adventures (Safe Harbor, Leap of Faith and Dreams of Shrouded Silk) and 15 new profiles, from the cursed werewolf boys and the Witches of Boons and Blights to the Priest of the Empty Sky. Each adventure also uses profiles you already have, such as Lady, zoogs, nightgaunts and Hune-Mists.",text,What's new: 2026-11-28-kingsport-mysteries,js/whatsnew.js:16
+"Tick Arkham Mysteries under Books we own in the GM tab to get its three adventures (The Ophidian’s Nightmare, One for the Road and The Thricefold Power), its 16 enemies with their dice pools and page numbers, and the Ars Magnum Oculus in the tomes list. People added by Start this adventure now keep the book’s note to you separately, so showing them to players doesn’t give anything away.",text,What's new: 2026-11-25-arkham-mysteries,js/whatsnew.js:32
+"Tick Kingsport Mysteries under Books we own in the GM tab to get its three adventures (Safe Harbor, Leap of Faith and Dreams of Shrouded Silk) and 15 new profiles, from the cursed werewolf boys and the Witches of Boons and Blights to the Priest of the Empty Sky. Each adventure also uses profiles you already have, such as Lady, zoogs, nightgaunts and Hune-Mists.",text,What's new: 2026-11-28-kingsport-mysteries,js/whatsnew.js:20
 tier {n},text,,js/ledger/3-render.js:360
 Tier {n},text,Catalog,js/catalog.js:284
 Tier {n} · {xp} XP,text,,js/ledger/3-render.js:335 js/ledger/4-creator.js:156
@@ -4016,7 +4019,7 @@ To the Greater Quarry,text,Adventure: dk-quarry,js/adventures.js:189
 "To use a tome, an investigator must first read it: a difficult Knowledge or Lore action (very difficult if it’s in an ancient language or code). After that they can cast its spells while holding it open and reading aloud. On Lore or Knowledge actions about its topics, each die gets +1.",text,,js/ledger/3-render.js:443
 today {time},text,,js/admin.js:18
 Tomes,text,Catalog,js/catalog.js:338 js/ledger/3-render.js:226
-"Tomes from the book, and the adventure’s creatures",text,What's new: 2026-11-12-tomes,js/whatsnew.js:53
+"Tomes from the book, and the adventure’s creatures",text,What's new: 2026-11-12-tomes,js/whatsnew.js:57
 "Tomes, relics &amp; debts",text,,js/ledger/3-render.js:226 help.html:99 help.html:100
 Tommy Muldoon,text,Enemy: Tommy Muldoon,js/npcs.js:611
 Tongue Ichor,text,Enemy: Tindalos Alpha,js/npcs.js:434
@@ -4040,7 +4043,7 @@ Tough Love,text,Enemy: Nancy “Granny” Orne,js/npcs.js:603
 Touring Car (new),text,Catalog,js/catalog.js:254
 Touring Car (used),text,Catalog,js/catalog.js:254
 Townsperson,text,Adventure: sn-comet; Adventure: dk-icon; Enemy: Townsperson,js/adventures.js:112 js/adventures.js:166 js/npcs.js:87
-Track the negative side of personality,text,What's new: 2026-11-14-negative,js/whatsnew.js:42
+Track the negative side of personality,text,What's new: 2026-11-14-negative,js/whatsnew.js:46
 Tracker,text,Catalog,js/catalog.js:160
 Trained,text,Catalog,js/catalog.js:161
 Trait,text,Catalog,js/catalog.js:326 js/catalog.js:327 js/ledger/4-creator.js:132
@@ -4293,10 +4296,10 @@ When it’s the investigators’ turn in a fight,text,,js/home.js:116
 "When someone within 20 ft is targeted by a complex action, a Presence reaction makes Alterri the target instead.",text,"Enemy: Alterri, Starving Artist",js/npcs.js:640
 "When someone within 50 ft casts a spell, a Lore reaction (−1 to the die) makes it fail. A 1 costs 1 horror.",text,Tome: Fragments of the Book of Eibon,js/tomes.js:25
 When the GM reveals a clue to me,text,,js/home.js:116
-"When the GM ticks Dreams of Kingsport under Books we own, players get the Dreamer archetype (choose which three skills can reach 3+), four weapons, sailing gear and boats, three tomes, four favors, six relics and the Litany of Dreams trauma. GMs get its 38 enemies and allies, from Kingsport townsfolk to gugs and shantaks, and 13 adventures, including the full Dream Manifest. Unique traumas from Songs of New Orleans now appear in the trauma picker too.",text,What's new: 2026-11-27-kingsport,js/whatsnew.js:20
-"When the GM ticks Songs of New Orleans under Books we own, players get the Musician archetype, seven weapons, musical instruments and other gear, three tomes, and lists for Voodoo rituals, relics and favors on their sheets. GMs get its 13 enemies and allies and seven adventures, from the full Krewe in Yellow to six short mysteries around the city.",text,What's new: 2026-11-27-new-orleans,js/whatsnew.js:24
+"When the GM ticks Dreams of Kingsport under Books we own, players get the Dreamer archetype (choose which three skills can reach 3+), four weapons, sailing gear and boats, three tomes, four favors, six relics and the Litany of Dreams trauma. GMs get its 38 enemies and allies, from Kingsport townsfolk to gugs and shantaks, and 13 adventures, including the full Dream Manifest. Unique traumas from Songs of New Orleans now appear in the trauma picker too.",text,What's new: 2026-11-27-kingsport,js/whatsnew.js:24
+"When the GM ticks Songs of New Orleans under Books we own, players get the Musician archetype, seven weapons, musical instruments and other gear, three tomes, and lists for Voodoo rituals, relics and favors on their sheets. GMs get its 13 enemies and allies and seven adventures, from the full Krewe in Yellow to six short mysteries around the city.",text,What's new: 2026-11-27-new-orleans,js/whatsnew.js:28
 "When the story is over, mark the campaign complete. It moves to Completed on your campaigns page with its finish date, and everything stays readable. Investigators can still be brought into new campaigns.",text,,js/ledger/6-gm.js:372
-"When the story is over, the owner or GM can mark the campaign complete from the bottom of the Journal: it becomes a read-only record under Completed on your campaigns page. In Settings, owners can also turn on the GM tools for themselves and let the GM edit every investigator.",text,What's new: 2026-10-24-finish,js/whatsnew.js:68
+"When the story is over, the owner or GM can mark the campaign complete from the bottom of the Journal: it becomes a read-only record under Completed on your campaigns page. In Settings, owners can also turn on the GM tools for themselves and let the GM edit every investigator.",text,What's new: 2026-10-24-finish,js/whatsnew.js:72
 "When tracking with Intuition, learn one extra detail about the target (injuries, diet, abilities…) per success beyond the first.",text,Catalog,js/catalog.js:49
 "When you Aid an Ally, spend 1 insight to also aid a second ally within 15 feet.",text,Catalog,js/catalog.js:199
 "When you roll a 6 on a reaction to avoid an attack, heal 1 damage.",text,Catalog,js/catalog.js:43
